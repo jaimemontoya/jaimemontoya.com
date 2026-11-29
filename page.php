@@ -115,7 +115,13 @@ class Page
   }
   public function DisplayFooter()
   {
-    echo "\t\t<footer>\n\t\t\t<div>\n\t\t\t<a href=\"#\">Back to top</a>\n\t\t\t</div>\n\t\t</footer>\n";
+	echo "\t\t<footer>\n";
+    echo "\t\t\t<div>\n";
+    echo "\t\t\t\t<p><a href=\"/\">Home</a> · <a href=\"/about/\">About</a> · <a href=\"https://linkedin.com\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn</a> · <a href=\"#\">Back to top</a></p>\n";
+    echo "\t\t\t\t<p><small>&copy; " . date("Y") . " Jaime Montoya</small></p>\n";
+    echo "\t\t\t</div>\n";
+    echo "\t\t</footer>\n";
+    //echo "\t\t<footer>\n\t\t\t<div>\n\t\t\t<a href=\"#\">Back to top</a>\n\t\t\t</div>\n\t\t</footer>\n";
     //echo "\t\t<footer>\n\t\t\t<div>\n\t\t\tLast modified: <a href=\"https://github.com/jaimemontoya/jaimemontoya.com/commits/main/\">https://github.com/jaimemontoya/jaimemontoya.com/commits/main/</a>\n\t\t\t</div>\n\t\t</footer>\n";
   }
   public function BookReviewsBibliography()
