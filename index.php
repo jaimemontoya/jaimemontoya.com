@@ -258,7 +258,7 @@
       <strong>Stock Selection Rule:</strong> Capital goes exclusively into the world's top company by market cap at purchase time as a long-term hold.
     </li>
     <li>
-      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Trades are benchmarked against QQQ, SPY, and DIA on identical dates and amounts using XIRR for cash-flow timing.
+      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Investments are benchmarked against QQQ, SPY, and DIA on identical dates and amounts using XIRR for cash-flow timing.
     </li>
     <li>
       <strong>Price Appreciation Focus:</strong> Tracked via capital appreciation without dividend reinvestment modeling.
