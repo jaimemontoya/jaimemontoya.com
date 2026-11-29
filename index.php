@@ -258,9 +258,11 @@
 </section>  
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 27 November 2026.</h2>
+  <p>A live ranking of the world's top 10 companies by market capitalization. While I track the top 10 to monitor market leadership, my buy-and-hold rule targets the #1 company by market cap whenever new capital is deployed.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 27 November 2026.</h2>
+  <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on the founders and leaders driving global equity value.</p>
   <div id=\"richest-people\"></div>
   <hr>
   ";
