@@ -20,6 +20,37 @@
   <li>Keep portfolio performance and net worth data updated after U.S. market close.</li>
 </ul>
 
+<section id=\"about-jaime-montoya\">
+  <h2>About Jaime Montoya</h2>
+  <p>
+    I am a <strong>Fulbright alumnus</strong>, holder of a
+    <strong>Master's in Information Sciences and Technologies</strong> from the
+    <strong>Rochester Institute of Technology (RIT)</strong>, and a
+    <strong>Data Analyst and Data Engineer</strong> specializing in ETL
+    integrations at <strong>TEAM International Services Inc.</strong>
+    (headquartered in Lake Mary, Florida), based in San Salvador, El Salvador.
+  </p>
+  <p>
+    My academic and professional background is built on collecting, structuring,
+    and analyzing complex data—a discipline I bring directly to my personal
+    investing. <strong>jaimemontoya.com</strong> is my public, data-driven
+    experiment to test whether disciplined, high-conviction individual stock
+    picking can outperform passive index funds (QQQ, SPY, and DIA) over a
+    lifetime. Every long-term investment, cash flow, and benchmark comparison on
+    this site is tracked transparently—through both gains and drawdowns—to keep
+    my decisions accountable to the numbers rather than emotion. You can learn
+    more about my background on my <a href=\"/about/\">About page</a>.
+  </p>
+  <p>
+    <em
+      >Disclaimer: This website documents my personal portfolio tracking and
+      data experiments. Nothing here constitutes financial or investment
+      advice.</em
+    >
+  </p>
+</section>
+
+
 <p><span class=\"cod\">Data accurate as of 27 November 2026 at 4:00 PM EST (US Market Close).</span></p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Annualized Return (XIRR) Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 27 November 2026.</h2>
 <table style=\"border-collapse: collapse; border: 1px solid #0f0;\">
