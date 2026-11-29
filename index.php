@@ -272,8 +272,8 @@
   </ul>
 </section>
 <hr>
-<section id=\"lessons-learned\">
-  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Lessons Learned So Far</h2>
+<section id=\"key-observations\">
+  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
     <li>
       <strong>Concentration Cuts Both Ways:</strong> Buying only the #1 company by market cap delivers strong upside when leadership holds, but steep drawdowns when a dominant stock corrects—making patience through volatility essential.
