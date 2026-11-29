@@ -224,6 +224,39 @@
   <hr>
   <div id=\"jaime-montoya-capital\"></div>
   <hr>
+<section id=\"methodology\">
+  <h2>Methodology</h2>
+  <ul>
+    <li>
+      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Every real-money
+      stock purchase is matched against hypothetical purchases of the NASDAQ-100
+      (QQQ), S&amp;P 500 (SPY), and Dow Jones (DIA) made on the exact same dates
+      and for the exact same dollar amounts. Annualized returns are calculated
+      using <strong>XIRR</strong> to account for the precise timing and size of
+      each cash flow.
+    </li>
+    <li>
+      <strong>Price Appreciation Focus:</strong> Returns are tracked based on
+      capital appreciation (buy-and-hold share price performance) rather than
+      dividend reinvestment modeling.
+    </li>
+    <li>
+      <strong>Cross-Border Funding Costs:</strong> Capital is funded via
+      international wire transfers from El Salvador (through Banco de
+      Am&eacute;rica Central, carrying approximately <strong>$39.55 USD</strong>
+      in combined commission and taxes per transfer). To keep transfer friction
+      at or below <strong>1%</strong> of capital deployed, transfers are
+      generally batched to around <strong>$3,955 USD or more</strong>. Portfolio
+      performance reflects net capital deployed into equities.
+    </li>
+    <li>
+      <strong>Automated Market-Close Updates:</strong> All valuations and
+      benchmark comparisons update automatically following the U.S. market
+      close (4:00 PM EST).
+    </li>
+  </ul>
+</section>  
+  <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 27 November 2026.</h2>
   <div id=\"richest-company\"></div>
   <hr>
