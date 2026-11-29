@@ -270,7 +270,22 @@
       <strong>Automated Market-Close Updates:</strong> Valuations update automatically post-U.S. market close (4:00 PM EST).
     </li>
   </ul>
-</section> 
+</section>
+<hr>
+<section id=\"lessons-learned\">
+  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Lessons Learned So Far</h2>
+  <ul>
+    <li>
+      <strong>Concentration Cuts Both Ways:</strong> Buying only the #1 company by market cap delivers strong upside when leadership holds, but steep drawdowns when a dominant stock corrects—making patience through volatility essential.
+    </li>
+    <li>
+      <strong>Cross-Border Friction Matters:</strong> Paying ~$39.55 USD per international wire from El Salvador forces discipline; waiting to batch transfers at $3,955+ USD prevents fees from eroding returns before capital is even invested.
+    </li>
+    <li>
+      <strong>Index Benchmarks Are Tough to Beat:</strong> Measuring every purchase apples-to-apples against QQQ, SPY, and DIA via XIRR reveals how resilient broad market indexes are—and why true outperformance requires a multi-year horizon.
+    </li>
+  </ul>
+</section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 27 November 2026.</h2>
   <p>A live ranking of the world's top 10 companies by market capitalization, tracked to monitor global market leadership and the contenders competing behind #1.</p>
