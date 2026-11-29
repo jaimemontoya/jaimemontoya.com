@@ -252,40 +252,28 @@
   <div id=\"jaime-montoya-capital\"></div>
   <hr>
 <section id=\"methodology\">
-  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Methodology</h2>
+  <h2>Methodology</h2>
   <ul>
     <li>
-      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Every real-money
-      stock purchase is matched against hypothetical purchases of the NASDAQ-100
-      (QQQ), S&amp;P 500 (SPY), and Dow Jones (DIA) made on the exact same dates
-      and for the exact same dollar amounts. Annualized returns are calculated
-      using <strong>XIRR</strong> to account for the precise timing and size of
-      each cash flow.
+      <strong>Stock Selection Rule:</strong> Capital goes exclusively into the world's top company by market cap at purchase time as a long-term hold.
     </li>
     <li>
-      <strong>Price Appreciation Focus:</strong> Returns are tracked based on
-      capital appreciation (buy-and-hold share price performance) rather than
-      dividend reinvestment modeling.
+      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Trades are benchmarked against QQQ, SPY, and DIA on identical dates and amounts using XIRR for cash-flow timing.
     </li>
     <li>
-      <strong>Cross-Border Funding Costs:</strong> Capital is funded via
-      international wire transfers from El Salvador (through Banco de
-      Am&eacute;rica Central, carrying approximately <strong>$39.55 USD</strong>
-      in combined commission and taxes per transfer). To keep transfer friction
-      at or below <strong>1%</strong> of capital deployed, transfers are
-      generally batched to around <strong>$3,955 USD or more</strong>. Portfolio
-      performance reflects net capital deployed into equities.
+      <strong>Price Appreciation Focus:</strong> Tracked via capital appreciation without dividend reinvestment modeling.
     </li>
     <li>
-      <strong>Automated Market-Close Updates:</strong> All valuations and
-      benchmark comparisons update automatically following the U.S. market
-      close (4:00 PM EST).
+      <strong>Cross-Border Funding Costs:</strong> Funded via El Salvador wire transfers (~$39.55 USD fees/taxes), typically batched at $3,955+ USD to keep friction under 1%.
+    </li>
+    <li>
+      <strong>Automated Market-Close Updates:</strong> Valuations update automatically post-U.S. market close (4:00 PM EST).
     </li>
   </ul>
-</section>  
+</section> 
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 27 November 2026.</h2>
-  <p>A live ranking of the world's top 10 companies by market capitalization. While I track the top 10 to monitor market leadership, my buy-and-hold rule targets the #1 company by market cap whenever new capital is deployed.</p>
+  <p>A live ranking of the world's top 10 companies by market capitalization, tracked to monitor global market leadership and the contenders competing behind #1.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 27 November 2026.</h2>
