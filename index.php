@@ -252,7 +252,7 @@
   <div id=\"jaime-montoya-capital\"></div>
   <hr>
 <section id=\"methodology\">
-  <h2>Methodology</h2>
+  <h2>Strategy & Methodology</h2>
   <ul>
     <li>
       <strong>Stock Selection Rule:</strong> Capital goes exclusively into the world's top company by market cap at purchase time as a long-term hold.
