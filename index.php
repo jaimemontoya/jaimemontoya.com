@@ -273,17 +273,20 @@
 <hr>
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
-  <ul>
-    <li>
-      <strong>Concentration Cuts Both Ways:</strong> Buying only the #1 company by market cap delivers strong upside when leadership holds, but steep drawdowns when a dominant stock corrects—making patience through volatility essential.
-    </li>
-    <li>
-      <strong>Cross-Border Friction Matters:</strong> Paying ~$39.55 USD per international wire from El Salvador forces discipline; waiting to batch transfers at $3,955+ USD prevents fees from eroding returns before capital is even invested.
-    </li>
-    <li>
-      <strong>Index Benchmarks Are Tough to Beat:</strong> Measuring every purchase apples-to-apples against QQQ, SPY, and DIA via XIRR reveals how resilient broad market indexes are—and why true outperformance requires a multi-year horizon.
-    </li>
-  </ul>
+<ul>
+  <li>
+    <strong>Heavy Concentration Amplifies Drawdowns:</strong> While the strategy targets the #1 company by market cap, over 85% of total capital ($39,619 of $46,323) remains concentrated in NVIDIA (NVDA), which is currently driving a -15.11% total ROI (-$6,999.43 net loss). Meanwhile, newer allocations to Apple (AAPL)—which has reclaimed the #1 market cap spot at $5.21T—are already showing positive early momentum (+15.69% XIRR as of late November), illustrating how leadership rotation impacts a concentrated portfolio.
+  </li>
+  <li>
+    <strong>Benchmark Resilience Highlights Opportunity Cost:</strong> Comparing identical cash flows against QQQ (+14.32% XIRR / +$10,062.29), SPY (+12.22% XIRR / +$8,525.11), and DIA (+8.55% XIRR / +$5,888.61) shows a performance gap of roughly $12,888 to $17,062 against passive indexes. Broad diversification continues to smooth out single-stock corrections while compounding steadily.
+  </li>
+  <li>
+    <strong>Cross-Border Friction Demands Disciplined Batching:</strong> Paying ~$39.55 USD per international wire from El Salvador makes small, frequent buys inefficient; waiting to batch transfers at $3,955+ USD keeps transaction drag under 1% before capital is deployed.
+  </li>
+  <li>
+    <strong>Multi-Year Patience Is Non-Negotiable:</strong> Outperforming resilient market benchmarks with a concentrated, buy-and-hold approach requires enduring steep interim volatility without abandoning the thesis prematurely.
+  </li>
+</ul>
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 01 December 2026.</h2>
