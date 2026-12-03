@@ -276,16 +276,19 @@
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
     <li>
-      <strong>Heavy Concentration Amplifies Drawdowns:</strong> Heavy reliance on NVIDIA (NVDA) results in a <strong>-19.14% total ROI</strong> (<strong>-$8,867.28 net loss</strong>), demonstrating how single-stock concentration exposes the portfolio to severe leadership-rotation risk.
+      <strong>Single-Stock Concentration Drives Portfolio Losses:</strong> NVIDIA (NVDA) accounts for 85.53% ($39,619.36) of invested equity capital, driving 98.51% of the portfolio's -$8,867.28 net loss with a -22.05% ROI (-27.99% XIRR).
     </li>
     <li>
-      <strong>Benchmark Resilience Highlights an $11.4K+ Opportunity Cost:</strong> Passive index investments yield positive returns—such as <strong>+$2,610.70 (+5.64% ROI)</strong> in QQQ and <strong>+$2,582.81 (+5.58% ROI)</strong> in SPY—creating a performance deficit exceeding <strong>$11,400</strong>.
+      <strong>Inflow-Only Rules Limit Flexibility:</strong> Deploying capital exclusively into the top market-cap company leaves Apple (AAPL) as a smaller position ($6,445.21 invested, down -1.98% ROI) while large exposure remains tied to NVDA.
     </li>
     <li>
-      <strong>Cross-Border Friction Demands Disciplined Batching:</strong> International wire fees (~$39.55 USD from El Salvador) make frequent small purchases costly, requiring larger batched transfers (<strong>$3,955+ USD</strong>) to keep drag under 1%.
+      <strong>Passive Benchmarks Outperform Significantly:</strong> Replicating cash flows into broad indexes yielded gains—such as +$2,610.70 (+5.64% ROI) in QQQ—creating an opportunity cost gap of over $11,400.
     </li>
     <li>
-      <strong>Multi-Year Patience Is Non-Negotiable:</strong> Concentrated, long-term strategies demand the resilience to withstand deep interim drawdowns.
+      <strong>Net Worth Drawdown:</strong> Following mutual fund exits in mid-October 2026, total net worth sits at $43,389.40 as of 02 December 2026, marking a -27.86% pullback from the $60,149.61 peak on 05 October 2026.
+    </li>
+    <li>
+      <strong>Cross-Border Transaction Drag:</strong> International wire fees (~$39.55 USD from El Salvador) necessitate batched transfers of $3,955+ USD to keep fees under 1%.
     </li>
   </ul>
 </section>
