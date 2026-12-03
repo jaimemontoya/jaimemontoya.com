@@ -274,20 +274,20 @@
 <hr>
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
-<ul>
-  <li>
-    <strong>Heavy Concentration Amplifies Drawdowns:</strong> While the strategy targets the #1 company by market cap, over 85% of total capital ($39,619 of $46,323) remains concentrated in NVIDIA (NVDA), which is currently driving a -15.11% total ROI (-$6,999.43 net loss). Meanwhile, newer allocations to Apple (AAPL)—which has reclaimed the #1 market cap spot at $5.21T—are already showing positive early momentum (+15.69% XIRR as of late November), illustrating how leadership rotation impacts a concentrated portfolio.
-  </li>
-  <li>
-    <strong>Benchmark Resilience Highlights Opportunity Cost:</strong> Comparing identical cash flows against QQQ (+14.32% XIRR / +$10,062.29), SPY (+12.22% XIRR / +$8,525.11), and DIA (+8.55% XIRR / +$5,888.61) shows a performance gap of roughly $12,888 to $17,062 against passive indexes. Broad diversification continues to smooth out single-stock corrections while compounding steadily.
-  </li>
-  <li>
-    <strong>Cross-Border Friction Demands Disciplined Batching:</strong> Paying ~$39.55 USD per international wire from El Salvador makes small, frequent buys inefficient; waiting to batch transfers at $3,955+ USD keeps transaction drag under 1% before capital is deployed.
-  </li>
-  <li>
-    <strong>Multi-Year Patience Is Non-Negotiable:</strong> Outperforming resilient market benchmarks with a concentrated, buy-and-hold approach requires enduring steep interim volatility without abandoning the thesis prematurely.
-  </li>
-</ul>
+  <ul>
+    <li>
+      <strong>Heavy Concentration Amplifies Drawdowns:</strong> Heavy reliance on NVIDIA (NVDA) results in a <strong>-19.14% total ROI</strong> (<strong>-$8,867.28 net loss</strong>), demonstrating how single-stock concentration exposes the portfolio to severe leadership-rotation risk.
+    </li>
+    <li>
+      <strong>Benchmark Resilience Highlights an $11.4K+ Opportunity Cost:</strong> Passive index investments yield positive returns—such as <strong>+$2,610.70 (+5.64% ROI)</strong> in QQQ and <strong>+$2,582.81 (+5.58% ROI)</strong> in SPY—creating a performance deficit exceeding <strong>$11,400</strong>.
+    </li>
+    <li>
+      <strong>Cross-Border Friction Demands Disciplined Batching:</strong> International wire fees (~$39.55 USD from El Salvador) make frequent small purchases costly, requiring larger batched transfers (<strong>$3,955+ USD</strong>) to keep drag under 1%.
+    </li>
+    <li>
+      <strong>Multi-Year Patience Is Non-Negotiable:</strong> Concentrated, long-term strategies demand the resilience to withstand deep interim drawdowns.
+    </li>
+  </ul>
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 02 December 2026.</h2>
