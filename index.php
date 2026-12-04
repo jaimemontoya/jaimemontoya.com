@@ -9,13 +9,15 @@
 <p>To prove that disciplined individual stock picking can outperform passive indexing over a lifetime.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li style=\"margin-bottom: 0.4rem;\">Achieve long-term wealth growth by building a high-conviction stock portfolio that outperforms passive index funds.</li>
+  <li style=\"margin-bottom: 0.4rem;\">Achieve long-term wealth growth by building a high-conviction portfolio of the world's top 10 companies by market capitalization in an effort to outperform passive index funds.</li>
+  <li>Fund major life milestones—such as paying off a mortgage or financing a second master's degree—through disciplined, perpetual investment cycles that restart cleanly after each purchase.</li>
   <li>Maintain 100% transparency by tracking real-money performance in public—through both gains and drawdowns.</li>
 </ul>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Objectives</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
   <li style=\"margin-bottom: 0.4rem;\">Outperform the annualized return (XIRR) and total ROI of QQQ, SPY, and DIA over multi-year horizons.</li>
-  <li style=\"margin-bottom: 0.4rem;\">Avoid reckless losses and evaluate exits against the market rather than selling prematurely.</li>
+  <li style=\"margin-bottom: 0.4rem;\">Deploy capital systematically in $4,000+ batched tranches from surplus savings accumulated beyond a 1-month salary cash buffer.</li>
+  <li style=\"margin-bottom: 0.4rem;\">Avoid reckless losses and evaluate milestone exits against the market—prioritizing pruning sluggish ex-top-10 holdings at or above breakeven and harvesting gains from top performers, while holding underwater leaders until recovery.</li>
   <li>Keep portfolio performance and net worth data updated after U.S. market close.</li>
 </ul>
 <section id=\"about-jaime-montoya\">
@@ -255,19 +257,36 @@
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
   <ul>
     <li>
-      <strong>Stock Selection Rule:</strong> Capital goes exclusively into the world's top company by market cap at purchase time as a long-term hold.
+      <strong>Top-10 Market-Cap Selection Rule:</strong> Capital is deployed exclusively into the world's top 10 companies by market capitalization at the time of purchase, capturing established global leaders as well as rising contenders competing for the top spot.
     </li>
+	<li>
+	  <strong>High-Frequency Batched Deployments &amp; Fee Optimization:</strong> Capital is transferred via international wire from El Salvador (~$39.55 USD in wire fees and taxes) in batched tranches of $4,000+ USD (scaling upward alongside career income growth) whenever accumulated savings exceed a 1-month salary cash buffer. Trades are executed on Interactive Brokers (IBKR Pro) under the Tiered pricing schedule ($0.0035/share, ~$0.35 minimum per order—roughly ~$3.50–$3.80 total across 10 orders, or ~0.09% on a $4,000 tranche), keeping combined cross-border wire and execution friction near ~1.08% and declining as tranche sizes grow.
+	</li>
+	<li>
+	  <strong>Goal-Based Perpetual Cycles:</strong> Investments are accumulated to fund major life milestones—such as paying off a mortgage or financing a second master's degree—after which the cycle immediately restarts, either from zero after a full liquidation or by continuing consistent deployments from the remaining equity base.
+	</li>
+	<li>
+	  <strong>Disciplined, Non-Reckless Exit Framework:</strong> Positions are never liquidated prematurely or into temporary market drawdowns. When raising cash for a major milestone, exits are evaluated against the market in three tiers:
+	  <ol>
+        <li>
+          <strong>Dinosaur Pruning:</strong> Priority is given to clearing out sluggish holdings that have fallen out of the top 10 by market cap and are losing pace, provided they are at or above breakeven.
+        </li>
+        <li>
+          <strong>Winner Harvesting:</strong> When additional liquidity is needed, partial gains are trimmed from top-performing holdings trading near cycle highs while leaving core shares compounding.
+        </li>
+        <li>
+          <strong>Drawdown Protection:</strong> Temporarily underwater top-10 holdings are held patiently rather than sold at a loss, relying on flexible milestone timelines until market conditions recover.
+        </li>
+      </ol>
+	</li>
     <li>
-      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Investments are benchmarked against QQQ, SPY, and DIA on identical dates and amounts using XIRR for cash-flow timing.
+      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Every deposit and withdrawal is mirrored on identical dates and dollar amounts against hypothetical investments in QQQ, SPY, and DIA using XIRR to account accurately for cash-flow timing.
     </li>
     <li>
       <strong>Price Appreciation Focus:</strong> Tracked via capital appreciation without dividend reinvestment modeling.
     </li>
     <li>
-      <strong>Cross-Border Funding Costs:</strong> Funded via El Salvador wire transfers (~$39.55 USD fees/taxes), typically batched at $3,955+ USD to keep friction under 1%.
-    </li>
-    <li>
-      <strong>Automated Market-Close Updates:</strong> Valuations update automatically post-U.S. market close (4:00 PM EST).
+      <strong>Automated Market-Close Updates:</strong> Portfolio valuations, net worth figures, and benchmark comparisons update automatically after U.S. market close (4:00 PM EST).
     </li>
   </ul>
 </section>
@@ -276,25 +295,16 @@
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
     <li>
-      <strong>Single-Stock Concentration Drives Portfolio Losses:</strong> NVIDIA (NVDA) accounts for 85.53% ($39,619.36) of invested equity capital, driving 98.51% of the portfolio's -$8,867.28 net loss with a -22.05% ROI (-27.99% XIRR).
+      <strong>Legacy Concentration &amp; Portfolio Impact:</strong> Past single-stock weighting in NVIDIA (NVDA) accounted for the vast majority of invested equity and net losses, which ongoing diversification into the top 10 market-cap leaders helps mitigate organically without forced selling.
     </li>
     <li>
-      <strong>Inflow-Only Rules Limit Flexibility:</strong> Deploying capital exclusively into the top market-cap company leaves Apple (AAPL) as a smaller position ($6,445.21 invested, down -1.98% ROI) while large exposure remains tied to NVDA.
-    </li>
-    <li>
-      <strong>Passive Benchmarks Outperform Significantly:</strong> Replicating cash flows into broad indexes yielded gains—such as +$2,610.70 (+5.64% ROI) in QQQ—creating an opportunity cost gap of over $11,400.
-    </li>
-    <li>
-      <strong>Net Worth Drawdown:</strong> Following mutual fund exits in mid-October 2026, total net worth sits at $43,389.40 as of 02 December 2026, marking a -27.86% pullback from the $60,149.61 peak on 05 October 2026.
-    </li>
-    <li>
-      <strong>Cross-Border Transaction Drag:</strong> International wire fees (~$39.55 USD from El Salvador) necessitate batched transfers of $3,955+ USD to keep fees under 1%.
+      <strong>Benchmark Performance &amp; Net Worth Tracking:</strong> Broad market indexes like QQQ have significantly outperformed the active approach, while total net worth and cash reserves reflect recent fund liquidations and ongoing transaction fee efficiencies.
     </li>
   </ul>
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 02 December 2026.</h2>
-  <p>A live ranking of the world's top 10 companies by market capitalization, tracked to monitor global market leadership and the contenders competing behind #1.</p>
+  <p>A live ranking of the world's top 10 companies by market capitalization, serving as the active investment universe for new $4,000+ deployments and the benchmark for pruning former top-10 laggards.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 02 December 2026.</h2>
