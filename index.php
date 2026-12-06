@@ -294,10 +294,16 @@
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
     <li>
-      <strong>Legacy Concentration &amp; Portfolio Impact:</strong> Past single-stock weighting in NVIDIA (NVDA) accounted for the vast majority of invested equity and net losses, which ongoing diversification into the top 10 market-cap leaders helps mitigate organically without forced selling.
+      <strong>Legacy Concentration &amp; Portfolio Drawdown:</strong> Past single-stock concentration in NVIDIA (NVDA) continues to drive the majority of the portfolio's equity exposure and unrealized drawdown&mdash;currently standing at a <strong>-25.48% total ROI</strong> (<strong>-36.86% XIRR</strong>, or <strong>-$11,805.28</strong> net loss). Transitioning future capital deployments across the world's top 10 companies by market capitalization is designed to gradually dilute single-stock risk organically without triggering forced losses during market pullbacks.
     </li>
     <li>
-      <strong>Benchmark Performance &amp; Net Worth Tracking:</strong> Broad market indexes like QQQ have significantly outperformed the active approach, while total net worth and cash reserves reflect recent fund liquidations and ongoing transaction fee efficiencies.
+      <strong>Benchmark Performance &amp; Opportunity Cost:</strong> Over the same period (12 November 2024 to 06 December 2026), identical cash flows deployed into passive index ETFs would have generated positive returns across all three benchmarks: <strong>S&amp;P 500 (SPY)</strong> at <strong>+7.26% total ROI</strong> (<strong>+10.37% XIRR</strong> / <strong>+$3,362.97</strong>), <strong>NASDAQ-100 (QQQ)</strong> at <strong>+6.29% total ROI</strong> (<strong>+9.00% XIRR</strong> / <strong>+$2,914.73</strong>), and <strong>Dow Jones (DIA)</strong> at <strong>+4.40% total ROI</strong> (<strong>+6.30% XIRR</strong> / <strong>+$2,037.26</strong>). This creates a current performance spread of <strong>$13,842.54 to $15,168.25</strong> between the active portfolio and passive indexing, underscoring the short-term volatility trade-off of concentrated stock picking.
+    </li>
+    <li>
+      <strong>Disciplined Fee Optimization &amp; Batching:</strong> Executing international wires from El Salvador (~$39.55 USD in wire fees and taxes) alongside Interactive Brokers Tiered pricing (~$3.50&ndash;$3.80 across 10 orders) makes batch size critical. Waiting to deploy surplus savings in <strong>$4,000+ USD tranches</strong> keeps total cross-border and execution friction near <strong>~1.08%</strong> (and shrinking as tranche sizes scale), preserving capital efficiency before market exposure begins.
+    </li>
+    <li>
+      <strong>Patience Within Perpetual Milestone Cycles:</strong> Under the non-reckless exit framework, underwater top-10 leaders are held through drawdowns rather than liquidated prematurely, while milestone liquidity (such as mortgage paydowns or graduate tuition) relies on pruning sluggish ex-top-10 holdings at or above breakeven and trimming winners near cycle highs.
     </li>
   </ul>
 </section>
