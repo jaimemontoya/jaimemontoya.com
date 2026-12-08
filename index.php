@@ -263,7 +263,18 @@
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li><strong>Organic Evolution &amp; Cost Efficiency:</strong> Selecting 1 to 10 current top-cap leaders per tranche avoids single-batch \"closet indexing,\" dilutes legacy single-stock concentration (e.g., NVIDIA) over time, keeps transaction friction low (1.00%–1.08%), and aligns liquidity with multi-year milestone cycles.</li>
+    <li>
+      <strong>Legacy Concentration &amp; Organic Diversification:</strong> Past single-stock concentration in <strong>NVIDIA (NVDA)</strong>—which represents <strong>85.53%</strong> ($39,619.36) of total invested capital ($46,323.37)—continues to drive <strong>98.09%</strong> of the portfolio's unrealized drawdown (-$11,579.34 of the -$11,805.28 total net loss, or -25.48% total ROI / -36.86% XIRR). Recent capital deployment into <strong>Apple (AAPL)</strong> ($6,445.21 invested, currently -3.43% ROI / -$221.00) marks the active execution of broadening exposure across the world's top 10 companies by market capitalization to gradually dilute single-stock risk without triggering forced losses.
+    </li>
+    <li>
+      <strong>Benchmark Performance &amp; Opportunity Cost:</strong> Over the same period (12 November 2024 to 06 December 2026), identical cash flows deployed into passive index ETFs would have generated positive returns across all three benchmarks: <strong>S&amp;P 500 (SPY)</strong> at <strong>+7.26%</strong> total ROI (+10.37% XIRR / +$3,362.97), <strong>NASDAQ-100 (QQQ)</strong> at <strong>+6.29%</strong> total ROI (+9.00% XIRR / +$2,914.73), and <strong>Dow Jones (DIA)</strong> at <strong>+4.40%</strong> total ROI (+6.30% XIRR / +$2,037.26). This creates a current performance spread of <strong>$13,842.54 to $15,168.25</strong> between the active portfolio and passive indexing, underscoring the short-term volatility trade-off of concentrated stock picking.
+    </li>
+    <li>
+      <strong>Disciplined Fee Optimization &amp; Batching:</strong> Executing international wires from El Salvador (~$39.55 USD in wire fees and taxes) alongside Interactive Brokers Tiered pricing (~$3.50–$3.80 across 10 orders) makes batch size critical. Waiting to deploy surplus savings in <strong>$4,000+ USD tranches</strong> keeps total cross-border and execution friction near <strong>~1.08%</strong> (and shrinking as tranche sizes scale), preserving capital efficiency before market exposure begins.
+    </li>
+    <li>
+      <strong>Patience &amp; Ex-Top-10 Pruning Discipline:</strong> Under the non-reckless exit framework, underwater top-10 leaders (<strong>NVDA</strong>, <strong>AAPL</strong>, and <strong>AMZN</strong>) are held patiently through drawdowns rather than liquidated prematurely. Meanwhile, <strong>Pfizer (PFE)</strong> ($55.00 invested, currently -8.84% ROI / -$4.86) serves as a live test case for <em>Dinosaur Pruning</em>—held until it reaches breakeven or above before clearing it out to redeploy into current top-10 market-cap contenders.
+    </li>
   </ul>
 </section>
   <hr>
