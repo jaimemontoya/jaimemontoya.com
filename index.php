@@ -256,57 +256,14 @@
     <li><strong>Per-Tranche Selection &amp; Sizing:</strong> On each deployment, dynamically select 1 to 10 companies from the current global top 10 by market cap using conviction weighting—allowing the overall portfolio to diversify naturally across cycles as market leaders rotate.</li>
     <li><strong>Execution &amp; Costs:</strong> Deploy $4,000+ tranches wired from El Salvador (~$39.55 fees) via IBKR Pro Tiered pricing ($0.0035/share; ~$0.35–$3.50 per batch), keeping total friction around 1.00%–1.08%.</li>
     <li><strong>Perpetual Milestone Cycles &amp; Exits:</strong> Accumulate capital across multi-year horizons tailored to each major life milestone (starting with a ~3-year house mortgage payoff), restarting cleanly after each milestone. Exits follow a 3-tier non-reckless framework (dinosaur pruning, winner harvesting, and drawdown holding) while benchmarking XIRR daily against QQQ, SPY, and DIA at 4:00 PM EST.</li>
-	a
     <li>
-      <strong>Top-10 Market-Cap Selection Rule:</strong> Capital is deployed exclusively into the world's top 10 companies by market capitalization at the time of purchase, capturing established global leaders as well as rising contenders competing for the top spot.
-    </li>
-	<li>
-	  <strong>High-Frequency Batched Deployments &amp; Fee Optimization:</strong> Capital is transferred via international wire from El Salvador (~$39.55 USD in wire fees and taxes) in batched tranches of $4,000+ USD (scaling upward alongside career income growth) whenever accumulated savings exceed a 1-month salary cash buffer. Trades are executed on Interactive Brokers (IBKR Pro) under the Tiered pricing schedule ($0.0035/share, ~$0.35 minimum per order—roughly ~$3.50–$3.80 total across 10 orders, or ~0.09% on a $4,000 tranche), keeping combined cross-border wire and execution friction near ~1.08% and declining as tranche sizes grow.
-	</li>
-	<li>
-	  <strong>Goal-Based Perpetual Cycles:</strong> Investments are accumulated to fund major life milestones—such as paying off a mortgage or financing a second master's degree—after which the cycle immediately restarts, either from zero after a full liquidation or by continuing consistent deployments from the remaining equity base.
-	</li>
-	<li>
-	  <strong>Disciplined, Non-Reckless Exit Framework:</strong> Positions are never liquidated prematurely or into temporary market drawdowns. When raising cash for a major milestone, exits are evaluated against the market in three tiers:
-	  <ol>
-        <li>
-          <strong>Dinosaur Pruning:</strong> Priority is given to clearing out sluggish holdings that have fallen out of the top 10 by market cap and are losing pace, provided they are at or above breakeven.
-        </li>
-        <li>
-          <strong>Winner Harvesting:</strong> When additional liquidity is needed, partial gains are trimmed from top-performing holdings trading near cycle highs while leaving core shares compounding.
-        </li>
-        <li>
-          <strong>Drawdown Protection:</strong> Temporarily underwater top-10 holdings are held patiently rather than sold at a loss, relying on flexible milestone timelines until market conditions recover.
-        </li>
-      </ol>
-	</li>
-    <li>
-      <strong>Apples-to-Apples Benchmarking (XIRR):</strong> Every deposit and withdrawal is mirrored on identical dates and dollar amounts against hypothetical investments in QQQ, SPY, and DIA using XIRR to account accurately for cash-flow timing.
-    </li>
-    <li>
-      <strong>Price Appreciation Focus:</strong> Tracked via capital appreciation without dividend reinvestment modeling.
-    </li>
-    <li>
-      <strong>Automated Market-Close Updates:</strong> Portfolio valuations, net worth figures, and benchmark comparisons update automatically after U.S. market close (4:00 PM EST).
-    </li>
   </ul>
 </section>
 <hr>
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li>
-      <strong>Legacy Concentration &amp; Portfolio Drawdown:</strong> Past single-stock concentration in NVIDIA (NVDA) continues to drive the majority of the portfolio's equity exposure and unrealized drawdown&mdash;currently standing at a <strong>-25.48% total ROI</strong> (<strong>-36.86% XIRR</strong>, or <strong>-$11,805.28</strong> net loss). Transitioning future capital deployments across the world's top 10 companies by market capitalization is designed to gradually dilute single-stock risk organically without triggering forced losses during market pullbacks.
-    </li>
-    <li>
-      <strong>Benchmark Performance &amp; Opportunity Cost:</strong> Over the same period (12 November 2024 to 06 December 2026), identical cash flows deployed into passive index ETFs would have generated positive returns across all three benchmarks: <strong>S&amp;P 500 (SPY)</strong> at <strong>+7.26% total ROI</strong> (<strong>+10.37% XIRR</strong> / <strong>+$3,362.97</strong>), <strong>NASDAQ-100 (QQQ)</strong> at <strong>+6.29% total ROI</strong> (<strong>+9.00% XIRR</strong> / <strong>+$2,914.73</strong>), and <strong>Dow Jones (DIA)</strong> at <strong>+4.40% total ROI</strong> (<strong>+6.30% XIRR</strong> / <strong>+$2,037.26</strong>). This creates a current performance spread of <strong>$13,842.54 to $15,168.25</strong> between the active portfolio and passive indexing, underscoring the short-term volatility trade-off of concentrated stock picking.
-    </li>
-    <li>
-      <strong>Disciplined Fee Optimization &amp; Batching:</strong> Executing international wires from El Salvador (~$39.55 USD in wire fees and taxes) alongside Interactive Brokers Tiered pricing (~$3.50&ndash;$3.80 across 10 orders) makes batch size critical. Waiting to deploy surplus savings in <strong>$4,000+ USD tranches</strong> keeps total cross-border and execution friction near <strong>~1.08%</strong> (and shrinking as tranche sizes scale), preserving capital efficiency before market exposure begins.
-    </li>
-    <li>
-      <strong>Patience Within Perpetual Milestone Cycles:</strong> Under the non-reckless exit framework, underwater top-10 leaders are held through drawdowns rather than liquidated prematurely, while milestone liquidity (such as mortgage paydowns or graduate tuition) relies on pruning sluggish ex-top-10 holdings at or above breakeven and trimming winners near cycle highs.
-    </li>
+    <li><strong>Organic Evolution &amp; Cost Efficiency:</strong> Selecting 1 to 10 current top-cap leaders per tranche avoids single-batch "closet indexing," dilutes legacy single-stock concentration (e.g., NVIDIA) over time, keeps transaction friction low (1.00%–1.08%), and aligns liquidity with multi-year milestone cycles.</li>
   </ul>
 </section>
   <hr>
