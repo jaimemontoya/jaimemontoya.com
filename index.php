@@ -263,7 +263,7 @@
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li><strong>Organic Evolution &amp; Cost Efficiency:</strong> Selecting 1 to 10 current top-cap leaders per tranche avoids single-batch "closet indexing," dilutes legacy single-stock concentration (e.g., NVIDIA) over time, keeps transaction friction low (1.00%–1.08%), and aligns liquidity with multi-year milestone cycles.</li>
+    <li><strong>Organic Evolution &amp; Cost Efficiency:</strong> Selecting 1 to 10 current top-cap leaders per tranche avoids single-batch \"closet indexing,\" dilutes legacy single-stock concentration (e.g., NVIDIA) over time, keeps transaction friction low (1.00%–1.08%), and aligns liquidity with multi-year milestone cycles.</li>
   </ul>
 </section>
   <hr>
