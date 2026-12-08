@@ -4,21 +4,19 @@
   $index->content .= "
 <hr>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Mission</h2>
-<p>To beat the market with individual stocks over index ETFs, documented through a live portfolio experiment tracking real-money investments against QQQ, SPY, and DIA.</p>
+<p>To outperform index ETFs (QQQ, SPY, DIA) through a live, real-money portfolio experiment with individual stocks.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Vision</h2>
-<p>To prove that disciplined individual stock picking can outperform passive indexing over a lifetime.</p>
+<p>To demonstrate that disciplined individual stock selection can beat passive indexing over a lifetime.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
   <li style=\"margin-bottom: 0.4rem;\">Achieve long-term wealth growth by building a high-conviction portfolio of the world's top 10 companies by market capitalization in an effort to outperform passive index funds.</li>
-  <li>Fund major life milestones—such as paying off a mortgage or financing a second master's degree—through disciplined, perpetual investment cycles that restart cleanly after each purchase.</li>
-  <li>Maintain 100% transparency by tracking real-money performance in public—through both gains and drawdowns.</li>
+  <li style=\"margin-bottom: 0.4rem;\"><strong>Portfolio &amp; Milestones:</strong> Build a high-conviction portfolio by dynamically selecting and weighting 1 to 10 companies from the current global top 10 by market cap on each deployment, aiming to outperform passive index funds and fund major life milestones—such as paying off a house mortgage or financing future personal goals—through perpetual investment cycles.</li>
+  <li><strong>Transparency:</strong> Maintain open, real-money tracking across all market environments.</li>
 </ul>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Objectives</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li style=\"margin-bottom: 0.4rem;\">Outperform the annualized return (XIRR) and total ROI of QQQ, SPY, and DIA over multi-year horizons.</li>
-  <li style=\"margin-bottom: 0.4rem;\">Deploy capital systematically in $4,000+ batched tranches from surplus savings accumulated beyond a 1-month salary cash buffer.</li>
-  <li style=\"margin-bottom: 0.4rem;\">Avoid reckless losses and evaluate milestone exits against the market—prioritizing pruning sluggish ex-top-10 holdings at or above breakeven and harvesting gains from top performers, while holding underwater leaders until recovery.</li>
-  <li>Keep portfolio performance and net worth data updated after U.S. market close.</li>
+  <li><strong>Performance &amp; Sizing:</strong> Outperform QQQ, SPY, and DIA annualized XIRR and total ROI over multi-year milestone horizons by investing surplus savings (beyond a 1-month salary cash buffer) in $4,000+ batched tranches into 1 to 10 current top-10 leaders per purchase.</li>
+  <li><strong>Risk &amp; Operations:</strong> Prevent panic selling, prune sluggish ex-top-10 holdings at or above breakeven, harvest partial profits on winners, hold underwater leaders until recovery, and publish daily updates post-market close.</li>
 </ul>
 <section id=\"about-jaime-montoya\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">About Jaime Montoya</h2>
@@ -255,6 +253,10 @@
 <section id=\"methodology\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
   <ul>
+    <li><strong>Per-Tranche Selection &amp; Sizing:</strong> On each deployment, dynamically select 1 to 10 companies from the current global top 10 by market cap using conviction weighting—allowing the overall portfolio to diversify naturally across cycles as market leaders rotate.</li>
+    <li><strong>Execution &amp; Costs:</strong> Deploy $4,000+ tranches wired from El Salvador (~$39.55 fees) via IBKR Pro Tiered pricing ($0.0035/share; ~$0.35–$3.50 per batch), keeping total friction around 1.00%–1.08%.</li>
+    <li><strong>Perpetual Milestone Cycles &amp; Exits:</strong> Accumulate capital across multi-year horizons tailored to each major life milestone (starting with a ~3-year house mortgage payoff), restarting cleanly after each milestone. Exits follow a 3-tier non-reckless framework (dinosaur pruning, winner harvesting, and drawdown holding) while benchmarking XIRR daily against QQQ, SPY, and DIA at 4:00 PM EST.</li>
+	a
     <li>
       <strong>Top-10 Market-Cap Selection Rule:</strong> Capital is deployed exclusively into the world's top 10 companies by market capitalization at the time of purchase, capturing established global leaders as well as rising contenders competing for the top spot.
     </li>
