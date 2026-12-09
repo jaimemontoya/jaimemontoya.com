@@ -271,7 +271,7 @@
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 08 December 2026.</h2>
-  <p>A live ranking of the world's top 10 companies by market capitalization, serving as the active investment universe for new $4,000+ deployments and the benchmark for pruning former top-10 laggards.</p>
+  <p>A live ranking of the world's top companies by market capitalization, offering macro context alongside the Two-Phase Market-Weight 11-Sector Leader strategy.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 08 December 2026.</h2>
