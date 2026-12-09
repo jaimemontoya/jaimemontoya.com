@@ -9,14 +9,14 @@
 <p>To demonstrate that disciplined individual stock selection can beat passive indexing over a lifetime.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li><strong>Sector-Wide Wealth Growth:</strong> Outperform passive index funds via a portfolio of #1 U.S. market-cap leaders across all 11 Yahoo Finance sectors.</li>
-  <li><strong>Two-Phase Portfolio &amp; Milestones:</strong> Populate all 11 sectors largest-to-smallest, then allocate ongoing capital proportionally to fund major life milestones.</li>
-  <li><strong>Transparency:</strong> Track real-money performance openly across market environments.</li>
+  <li><strong>Proportional Wealth Growth:</strong> Outperform passive index funds through custom sector leadership selection.</li>
+  <li><strong>Phased Population &amp; Milestones:</strong> Systematically populate industries from largest to smallest.</li>
+  <li><strong>Transparency:</strong> Openly track real-money performance across all market cycles.</li>
 </ul>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Objectives</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li><strong>Performance &amp; Sizing:</strong> Beat QQQ, SPY, and DIA over multi-year horizons by deploying $4,000+ tranches into unpopulated or underweight sectors.</li>
-  <li><strong>Risk &amp; Operations:</strong> Avoid panic selling, prune former top-3 leaders at/above breakeven, harvest partial winner profits, and publish daily updates.</li>
+  <li><strong>Performance &amp; Sizing:</strong> Outperform major index benchmarks over the long term via disciplined capital deployment.</li>
+  <li><strong>Risk &amp; Operations:</strong> Avoid emotional selling and publish regular performance updates.</li>
 </ul>
 <section id=\"about-jaime-montoya\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">About Jaime Montoya</h2>
@@ -253,29 +253,29 @@
 <section id=\"methodology\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
   <ul>
-    <li><strong>Phase 1 – Top-Down Sector Population:</strong> Deploy $4,000+ tranches into the #1 U.S.-listed market-cap company of unpopulated Yahoo Finance sectors.</li>
-    <li><strong>Phase 2 – Market-Weight Alignment:</strong> Align new $4,000+ tranches with Yahoo Finance live market weights by targeting underweight sector leaders.</li>
-    <li><strong>Execution &amp; Costs:</strong> Utilize IBKR Pro Tiered pricing and international wire transfers while maintaining low transaction friction.</li>
-    <li><strong>Perpetual Milestone Cycles &amp; Exits:</strong> Run multi-year milestone accumulation cycles with a structured exit framework and daily benchmark comparisons.</li>
+    <li><strong>Phase 1 – Top-Down Industry Population:</strong> Deploy capital into top market-cap companies across unpopulated industries.</li>
+  <li><strong>Phase 2 – Market-Weight Alignment:</strong> Direct subsequent tranches to underweight leaders to align with live weights.</li>
+  <li><strong>Execution &amp; Costs:</strong> Leverage tiered pricing and batched transfers to minimize transaction friction.</li>
+  <li><strong>Perpetual Milestone Cycles &amp; Exits:</strong> Execute multi-year accumulation with benchmark comparisons against QQQ, SPY, and DIA.</li>
   </ul>
 </section>
 <hr>
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li><strong>Legacy Concentration &amp; 11-Sector Diversification:</strong> Systematically dilute legacy single-stock concentration (such as NVIDIA) across broader sector leaders.</li>
-    <li><strong>Benchmark Performance &amp; Opportunity Cost:</strong> Monitor active portfolio returns against passive index benchmarks like SPY, QQQ, and DIA.</li>
-    <li><strong>Disciplined Fee Optimization &amp; Batching:</strong> Maintain cost efficiency by deploying capital in larger $4,000+ USD tranches.</li>
-    <li><strong>Patience &amp; Sector-Leader Pruning Discipline:</strong> Hold underwater leaders through drawdowns while executing predetermined pruning rules upon reaching breakeven.</li>
+    <li><strong>Legacy Concentration &amp; Diversification:</strong> Dilute legacy single-stock concentration by populating broader sector industry targets.</li>
+    <li><strong>Benchmark Performance:</strong> Measure active portfolio returns continuously against passive index benchmarks.</li>
+    <li><strong>Fee Optimization:</strong> Maintain cost efficiency by deploying capital in structured USD tranches.</li>
+    <li><strong>Discipline &amp; Pruning:</strong> Hold leaders through drawdowns while executing predetermined pruning rules upon reaching breakeven.</li>
   </ul>
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 08 December 2026.</h2>
-  <p>A live ranking of the world's top companies by market capitalization, offering macro context alongside the Two-Phase Market-Weight 11-Sector Leader strategy.</p>
+  <p>A live ranking of global market-cap leaders providing macro context for the strategy.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 08 December 2026.</h2>
-  <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on the founders and leaders driving global equity value.</p>
+  <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on equity value leaders.</p>
   <div id=\"richest-people\"></div>
   <hr>
   ";
