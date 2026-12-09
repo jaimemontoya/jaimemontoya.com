@@ -263,10 +263,18 @@
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li><strong>Legacy Concentration &amp; Diversification:</strong> Dilute legacy single-stock concentration by populating broader sector industry targets.</li>
-    <li><strong>Benchmark Performance:</strong> Measure active portfolio returns continuously against passive index benchmarks.</li>
-    <li><strong>Fee Optimization:</strong> Maintain cost efficiency by deploying capital in structured USD tranches.</li>
-    <li><strong>Discipline &amp; Pruning:</strong> Hold leaders through drawdowns while executing predetermined pruning rules upon reaching breakeven.</li>
+    <li>
+      <strong>Benchmark Spread &amp; Opportunity Cost:</strong> From 12 November 2024 to 09 December 2026, the active stock portfolio posted an annualized return (XIRR) of <strong>-35.29%</strong> and a total ROI of <strong>-24.69%</strong> (<strong>-$11,438.67</strong> net loss), trailing passive benchmarks across every metric. The portfolio underperformed <strong>NASDAQ-100 (QQQ)</strong> by <strong>59.14 percentage points</strong> in XIRR (<strong>23.85%</strong> vs. <strong>-35.29%</strong>) and <strong>42.28 percentage points</strong> in total ROI (<strong>17.59%</strong> vs. <strong>-24.69%</strong>), representing a <strong>$19,586.49</strong> opportunity-cost gap (<strong>$8,147.82</strong> hypothetical profit vs. <strong>-$11,438.67</strong> actual). Against <strong>S&amp;P 500 (SPY)</strong> and <strong>Dow Jones (DIA)</strong>, the XIRR spreads stand at <strong>-55.23 percentage points</strong> (<strong>19.94%</strong> benchmark) and <strong>-50.41 percentage points</strong> (<strong>15.12%</strong> benchmark), translating to dollar spreads of <strong>-$18,280.86</strong> and <strong>-$16,653.32</strong>, respectively.
+    </li>
+    <li>
+      <strong>Early-Stage Concentration &amp; Drawdown Drag:</strong> Active single-stock positions&mdash;including <strong>Apple (AAPL)</strong>, <strong>Nvidia (NVDA)</strong>, <strong>Amazon (AMZN)</strong>, and <strong>Pfizer (PFE)</strong>&mdash;have experienced pronounced drawdown drag during the initial industry-population phase, highlighting the short-term volatility of concentrated equity bets relative to broad index exposure.
+    </li>
+    <li>
+      <strong>Systematic Rebalancing &amp; Dilution:</strong> Ongoing capital deployment focuses on diluting legacy single-stock concentration by populating under-represented industries from largest to smallest market capitalization, aligning portfolio weights with live market structure rather than reacting to short-term price swings.
+    </li>
+    <li>
+      <strong>Cost Control &amp; Breakeven Discipline:</strong> Execution remains anchored to structured USD tranches to minimize transaction friction, while existing positions are held through drawdowns under strict, pre-defined pruning rules triggered upon reaching breakeven.
+    </li>
   </ul>
 </section>
   <hr>
