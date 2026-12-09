@@ -47,11 +47,11 @@
     >
   </p>
 </section>
-<p><span class=\"cod\">Data accurate as of 08 December 2026 at 4:00 PM EST (US Market Close).</span></p>
-<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Annualized Return (XIRR) Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 08 December 2026.</h2>
+<p><span class=\"cod\">Data accurate as of 09 December 2026 at 4:00 PM EST (US Market Close).</span></p>
+<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Annualized Return (XIRR) Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 09 December 2026.</h2>
 <table style=\"border-collapse: collapse; border: 1px solid #0f0;\">
   <tr>
-    <th colspan=\"4\" style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Annualized Return (XIRR) from 12 November 2024 to 08 December 2026</th>
+    <th colspan=\"4\" style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Annualized Return (XIRR) from 12 November 2024 to 09 December 2026</th>
   </tr>
   <tr>
     <td style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Jaime Montoya's Stock Portfolio: <span class=\"cod\">-38.30%</span></td>
@@ -62,10 +62,10 @@
 </table>
 <div id=\"annualized-return-xirr\"></div>
 <hr>
-<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Total ROI Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 08 December 2026.</h2>
+<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Total ROI Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 09 December 2026.</h2>
 <table style=\"border-collapse: collapse; border: 1px solid #0f0;\">
   <tr>
-    <th colspan=\"4\" style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Total ROI from 12 November 2024 to 08 December 2026</th>
+    <th colspan=\"4\" style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Total ROI from 12 November 2024 to 09 December 2026</th>
   </tr>
   <tr>
     <td style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Jaime Montoya's Stock Portfolio: <span class=\"cod\">-26.66%</span></td>
@@ -76,10 +76,10 @@
 </table>
 <div id=\"total-roi\"></div>
 <hr>
-<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Net Profit (USD) Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 08 December 2026.</h2>
+<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Net Profit (USD) Stock Portfolio Performance vs. NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA) from 12 November 2024 to 09 December 2026.</h2>
 <table style=\"border-collapse: collapse; border: 1px solid #0f0;\">
   <tr>
-    <th colspan=\"4\" style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Net Profit (USD) from 12 November 2024 to 08 December 2026</th>
+    <th colspan=\"4\" style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Net Profit (USD) from 12 November 2024 to 09 December 2026</th>
   </tr>
   <tr>
     <td style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Jaime Montoya's Stock Portfolio: <span class=\"cod\">-$12,349.90</span></td>
@@ -90,7 +90,7 @@
 </table>
 <div id=\"net-profit\"></div>
 <hr>
-<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Stock Investments from 12 November 2024 to 08 December 2026 versus hypothetical investments of the same amounts on NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA).</h2>
+<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Stock Investments from 12 November 2024 to 09 December 2026 versus hypothetical investments of the same amounts on NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA).</h2>
 
 <!-- Isolated Terminal Style Table Container Start --> 
 <div id=\"jaime-portfolio-terminal-table-root\"></div> 
@@ -173,24 +173,17 @@
             <tbody> 
                 <tr> 
                     <td class=\"font-bold\">Jaime Montoya's stock portfolio</td> 
-                    <td class=\"font-bold\">$46,323.37</td> 
-                    <td class=\"font-bold\">-$12,349.90</td> 
-                    <td class=\"font-bold\">-26.66%</td> 
-                    <td class=\"font-bold\">-38.30%</td> 
+                    <td class=\"font-bold\">$39,878.16</td> 
+                    <td class=\"font-bold\">+$6,807.30</td> 
+                    <td class=\"font-bold\">+17.07%</td> 
+                    <td class=\"font-bold\">+24.01%</td> 
                 </tr> 
                 <tr> 
                     <td class=\"indent-sub\">&bull; <strong>NVIDIA (NVDA) Total</strong></td> 
                     <td class=\"font-italic\">$39,619.36</td> 
-                    <td class=\"font-italic\">-$12,270.86</td> 
-                    <td class=\"font-italic\">-30.97%</td> 
-                    <td class=\"font-italic\">-38.77%</td> 
-                </tr> 
-                <tr> 
-                    <td class=\"indent-sub\">&bull; <strong>Apple (AAPL) Total</strong></td> 
-                    <td class=\"font-italic\">$6,445.21</td> 
-                    <td class=\"font-italic\">-$74.09</td> 
-                    <td class=\"font-italic\">-1.15%</td> 
-                    <td class=\"font-italic\">-14.98%</td> 
+                    <td class=\"font-italic\">+$6,812.24</td> 
+                    <td class=\"font-italic\">+17.19%</td> 
+                    <td class=\"font-italic\">+24.97%</td> 
                 </tr> 
                 <tr> 
                     <td class=\"indent-sub\">&bull; <strong>Amazon (AMZN) Total</strong></td> 
@@ -208,24 +201,24 @@
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">NASDAQ-100 (QQQ)</td> 
-                    <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$766.66</td> 
-                    <td class=\"font-bold\">+1.66%</td> 
-                    <td class=\"font-bold\">+2.34%</td> 
+                    <td>$39,878.16</td> 
+                    <td class=\"font-bold\">+$6,595.85</td> 
+                    <td class=\"font-bold\">+16.54%</td> 
+                    <td class=\"font-bold\">+18.12%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">S&P 500 (SPY)</td> 
-                    <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$1,640.56</td> 
-                    <td class=\"font-bold\">+3.54%</td> 
-                    <td class=\"font-bold\">+5.00%</td> 
+                    <td>$39,878.16</td> 
+                    <td class=\"font-bold\">+$5,351.65</td> 
+                    <td class=\"font-bold\">+13.42%</td> 
+                    <td class=\"font-bold\">+14.65%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">Dow Jones (DIA)</td> 
-                    <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$1,627.24</td> 
-                    <td class=\"font-bold\">+3.51%</td> 
-                    <td class=\"font-bold\">+4.96%</td> 
+                    <td>$39,878.16</td> 
+                    <td class=\"font-bold\">+$2,464.47</td> 
+                    <td class=\"font-bold\">+6.18%</td> 
+                    <td class=\"font-bold\">+6.85%</td> 
                 </tr> 
             </tbody> 
         </table> 
@@ -236,16 +229,16 @@
 
 <!-- Credits: https://share.google/aimode/yQsVJmze8gidycuiR -->  
   <hr>
-  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's investments from 12 April 2024 to 08 December 2026.</h2>
+  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's investments from 12 April 2024 to 09 December 2026.</h2>
   <ul>
-    <li><a href=\"beat-the-market/Capital.html\" target=\"_blank\" rel=\"noopener noreferrer\">Capital including chronological net worth resulting from investments and amounts in (a) Mutual funds (b) Bank accounts (c) Stock market. Data available from 5 May 2024 to 08 December 2026.</a>
-	<li><a href=\"beat-the-market/STOCKS.html\" target=\"_blank\" rel=\"noopener noreferrer\">Stock profits from 12 Nov 2024 to 08 December 2026.</a>
-    <li><a href=\"beat-the-market/AAPL.html\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Inc. (AAPL) investments from 12 November 2026 to 08 December 2026.</a>
-    <li><a href=\"beat-the-market/NVDA.html\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia Corporation (NVDA) investments from 12 November 2024 to 08 December 2026.</a>
+    <li><a href=\"beat-the-market/Capital.html\" target=\"_blank\" rel=\"noopener noreferrer\">Capital including chronological net worth resulting from investments and amounts in (a) Mutual funds (b) Bank accounts (c) Stock market. Data available from 5 May 2024 to 09 December 2026.</a>
+	<li><a href=\"beat-the-market/STOCKS.html\" target=\"_blank\" rel=\"noopener noreferrer\">Stock profits from 12 Nov 2024 to 09 December 2026.</a>
+    <li><a href=\"beat-the-market/AAPL.html\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Inc. (AAPL) investments from 12 November 2026 to 09 December 2026.</a>
+    <li><a href=\"beat-the-market/NVDA.html\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia Corporation (NVDA) investments from 12 November 2024 to 09 December 2026.</a>
     <li><a href=\"beat-the-market/AMZN.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon.com, Inc. (AMZN) investments from 18 November 2024 to 19 November 2024.</a>
     <li><a href=\"beat-the-market/PFE.html\" target=\"_blank\" rel=\"noopener noreferrer\">Pfizer Inc. (PFE) investments from 7 January 2025 to 1 July 2025.</a>
-	<li><a href=\"beat-the-market/MutualFundsPlusStocks.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mutual funds plus stocks investments total profits from 12 April 2024 to 08 December 2026.</a>
-	<li><a href=\"beat-the-market/MutualFunds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mutual funds profits from 12 Apr 2024 to 08 December 2026.</a>
+	<li><a href=\"beat-the-market/MutualFundsPlusStocks.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mutual funds plus stocks investments total profits from 12 April 2024 to 09 December 2026.</a>
+	<li><a href=\"beat-the-market/MutualFunds.html\" target=\"_blank\" rel=\"noopener noreferrer\">Mutual funds profits from 12 Apr 2024 to 09 December 2026.</a>
   </ul>
   <hr>
   <div id=\"jaime-montoya-capital\"></div>
@@ -270,11 +263,11 @@
   </ul>
 </section>
   <hr>
-  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 08 December 2026.</h2>
+  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 09 December 2026.</h2>
   <p>A live ranking of global market-cap leaders providing macro context for the strategy.</p>
   <div id=\"richest-company\"></div>
   <hr>
-  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 08 December 2026.</h2>
+  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 09 December 2026.</h2>
   <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on equity value leaders.</p>
   <div id=\"richest-people\"></div>
   <hr>
