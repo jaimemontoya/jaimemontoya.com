@@ -263,9 +263,15 @@
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li><strong>Early Drawdown Context:</strong> Prior concentrated picks posted -35.29% XIRR (-$11,438.67) through Dec 2026 versus SPY at 19.94%.</li>
-    <li><strong>Pivot to Sector Leaders:</strong> Switching to 11-sector cap-weighted buys eliminates single-sector concentration risk.</li>
-    <li><strong>Friction &amp; Tax Efficiency:</strong> Holding past leaders avoids capital gains drag while $4,000+ batches cap transfer costs.</li>
+    <li>
+      <strong>Early Drawdown Context:</strong> Prior concentrated picks posted a -21.76% XIRR (-$13,561.46 net profit / -29.28% Total ROI) through December 10, 2026, trailing passive benchmarks like QQQ (+9.73% XIRR / +$6,849.24), SPY (+7.78% XIRR / +$5,440.24), and DIA (+5.27% XIRR / +$3,653.53).
+    </li>
+    <li>
+      <strong>Pivot to 11-Sector Leaders:</strong> Transitioning to live market-cap-weighted purchases of the #1 company across all 11 sectors systematically dilutes early single-stock concentration risk (such as heavy early exposure to NVIDIA).
+    </li>
+    <li>
+      <strong>Friction &amp; Tax Efficiency:</strong> Holding past sector leaders indefinitely avoids unnecessary capital gains drag, while accumulating $4,000+ USD tranches in El Salvador caps international wire transfer costs near 1%.
+    </li>
   </ul>
 </section>
   <hr>
