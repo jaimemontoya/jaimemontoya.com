@@ -9,14 +9,14 @@
 <p>To demonstrate that disciplined individual stock selection can beat passive indexing over a lifetime.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li><strong>Proportional Wealth Growth:</strong> Outperform passive index funds through custom sector leadership selection.</li>
-  <li><strong>Phased Population &amp; Milestones:</strong> Systematically populate industries from largest to smallest.</li>
-  <li><strong>Transparency:</strong> Openly track real-money performance across all market cycles.</li>
+  <li><strong>Sector-Weighted Growth:</strong> Match live market weights across all 11 sectors on every purchase.</li>
+  <li><strong>Top-Cap Selection:</strong> Buy only the #1 company by market cap within each sector.</li>
+  <li><strong>Full Transparency:</strong> Track real-money results and cash flows against major index benchmarks.</li>
 </ul>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Objectives</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li><strong>Performance &amp; Sizing:</strong> Outperform major index benchmarks over the long term via disciplined capital deployment.</li>
-  <li><strong>Risk &amp; Operations:</strong> Avoid emotional selling and publish regular performance updates.</li>
+  <li><strong>Batched Wire Execution:</strong> Accumulate $4,000+ USD in El Salvador before wiring to minimize transfer fees.</li>
+    <li><strong>Zero-Turnover Discipline:</strong> Hold existing champions indefinitely and sell only for major life milestones.</li>
 </ul>
 <section id=\"about-jaime-montoya\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">About Jaime Montoya</h2>
@@ -253,37 +253,28 @@
 <section id=\"methodology\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
   <ul>
-    <li><strong>Phase 1 – Top-Down Industry Population:</strong> Deploy capital into top market-cap companies across unpopulated industries.</li>
-  <li><strong>Phase 2 – Market-Weight Alignment:</strong> Direct subsequent tranches to underweight leaders to align with live weights.</li>
-  <li><strong>Execution &amp; Costs:</strong> Leverage tiered pricing and batched transfers to minimize transaction friction.</li>
-  <li><strong>Perpetual Milestone Cycles &amp; Exits:</strong> Execute multi-year accumulation with benchmark comparisons against QQQ, SPY, and DIA.</li>
+    <li><strong>Step 1 – $4,000+ Batching:</strong> Save locally until reaching $4,000+ USD to keep wire fees near 1%.</li>
+    <li><strong>Step 2 – Live Sector Weights:</strong> Snapshot the 11 sector market weights on the day funds clear.</li>
+    <li><strong>Step 3 – 11 Sector Leaders:</strong> Buy fractional shares of the #1 market-cap stock in each sector.</li>
+    <li><strong>Step 4 – Milestone-Only Exits:</strong> Never sell former leaders due to rank shifts; sell only for major milestones.</li>
   </ul>
 </section>
 <hr>
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li>
-      <strong>Benchmark Spread &amp; Opportunity Cost:</strong> From 12 November 2024 to 09 December 2026, the active stock portfolio posted an annualized return (XIRR) of <strong>-35.29%</strong> and a total ROI of <strong>-24.69%</strong> (<strong>-$11,438.67</strong> net loss), trailing passive benchmarks across every metric. The portfolio underperformed <strong>NASDAQ-100 (QQQ)</strong> by <strong>59.14 percentage points</strong> in XIRR (<strong>23.85%</strong> vs. <strong>-35.29%</strong>) and <strong>42.28 percentage points</strong> in total ROI (<strong>17.59%</strong> vs. <strong>-24.69%</strong>), representing a <strong>$19,586.49</strong> opportunity-cost gap (<strong>$8,147.82</strong> hypothetical profit vs. <strong>-$11,438.67</strong> actual). Against <strong>S&amp;P 500 (SPY)</strong> and <strong>Dow Jones (DIA)</strong>, the XIRR spreads stand at <strong>-55.23 percentage points</strong> (<strong>19.94%</strong> benchmark) and <strong>-50.41 percentage points</strong> (<strong>15.12%</strong> benchmark), translating to dollar spreads of <strong>-$18,280.86</strong> and <strong>-$16,653.32</strong>, respectively.
-    </li>
-    <li>
-      <strong>Early-Stage Concentration &amp; Drawdown Drag:</strong> Active single-stock positions&mdash;including <strong>Apple (AAPL)</strong>, <strong>Nvidia (NVDA)</strong>, <strong>Amazon (AMZN)</strong>, and <strong>Pfizer (PFE)</strong>&mdash;have experienced pronounced drawdown drag during the initial industry-population phase, highlighting the short-term volatility of concentrated equity bets relative to broad index exposure.
-    </li>
-    <li>
-      <strong>Systematic Rebalancing &amp; Dilution:</strong> Ongoing capital deployment focuses on diluting legacy single-stock concentration by populating under-represented industries from largest to smallest market capitalization, aligning portfolio weights with live market structure rather than reacting to short-term price swings.
-    </li>
-    <li>
-      <strong>Cost Control &amp; Breakeven Discipline:</strong> Execution remains anchored to structured USD tranches to minimize transaction friction, while existing positions are held through drawdowns under strict, pre-defined pruning rules triggered upon reaching breakeven.
-    </li>
+    <li><strong>Early Drawdown Context:</strong> Prior concentrated picks posted -35.29% XIRR (-$11,438.67) through Dec 2026 versus SPY at 19.94%.</li>
+    <li><strong>Pivot to Sector Leaders:</strong> Switching to 11-sector cap-weighted buys eliminates single-sector concentration risk.</li>
+    <li><strong>Friction &amp; Tax Efficiency:</strong> Holding past leaders avoids capital gains drag while $4,000+ batches cap transfer costs.</li>
   </ul>
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 09 December 2026.</h2>
-  <p>A live ranking of global market-cap leaders providing macro context for the strategy.</p>
+  <p>A live ranking of the world's top 10 companies by market capitalization, illustrating macro market concentration and the largest equity leaders driving overall index weights.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 09 December 2026.</h2>
-  <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on equity value leaders.</p>
+  <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on how founder-led equity ownership aligns with dominant market-cap leadership.</p>
   <div id=\"richest-people\"></div>
   <hr>
   ";
