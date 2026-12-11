@@ -405,6 +405,7 @@
     </tr>
   </tfoot>
 </table>
+<!-- Credits: https://share.google/aimode/tl0e6PTTpKwcNpvnx -->
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 10 December 2026.</h2>
