@@ -9,14 +9,14 @@
 <p>To demonstrate that disciplined individual stock selection can beat passive indexing over a lifetime.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li><strong>Sector-Weighted Growth:</strong> Match live market weights across all 11 sectors on every purchase.</li>
-  <li><strong>Top-Cap Selection:</strong> Buy only the #1 company by market cap within each sector.</li>
-  <li><strong>Full Transparency:</strong> Track real-money results and cash flows against major index benchmarks.</li>
+  <li><strong>Sector Alignment:</strong> Match live S&amp;P 500 GICS weights across all 11 sectors on every purchase.</li>
+    <li><strong>Consensus Selection:</strong> Buy the top-scoring S&amp;P 500 stock per sector using an objective ensemble rubric (Seeking Alpha Quant, Morningstar, and Zacks).</li>
+    <li><strong>Open Tracking:</strong> Log real-money trades, cash flows, and purchase-day scorecards against QQQ, SPY, and DIA.</li>
 </ul>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Objectives</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
-  <li><strong>Batched Wire Execution:</strong> Accumulate $4,000+ USD in El Salvador before wiring to minimize transfer fees.</li>
-    <li><strong>Zero-Turnover Discipline:</strong> Hold existing champions indefinitely and sell only for major life milestones.</li>
+  <li><strong>$5,000+ Batches:</strong> Save at least $5,000 USD locally before wiring to Interactive Brokers (IBKR Pro – Tiered) to keep transfer drag near 0.80% and 11-trade commissions at $3.85.</li>
+  <li><strong>Milestone Exits Only:</strong> Avoid routine turnover and liquidate only during bull markets for major goals, such as a $90,000 mortgage payoff or graduate degree.</li>
 </ul>
 <section id=\"about-jaime-montoya\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">About Jaime Montoya</h2>
@@ -252,35 +252,64 @@
   <hr>
 <section id=\"methodology\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
+  <p>
+    Every deployment follows a deterministic, rules-based process so any human or AI auditor can reproduce the exact 11-stock order list on execution day.
+  </p>
+  <h3>Step 1 – $5,000+ Batching &amp; Execution</h3>
   <ul>
-    <li><strong>Step 1 – $4,000+ Batching:</strong> Save locally until reaching $4,000+ USD to keep wire fees near 1%.</li>
-    <li><strong>Step 2 – Live Sector Weights:</strong> Snapshot the 11 sector market weights on the day funds clear.</li>
-    <li><strong>Step 3 – 11 Sector Leaders:</strong> Buy fractional shares of the #1 market-cap stock in each sector.</li>
-    <li><strong>Step 4 – Milestone-Only Exits:</strong> Never sell former leaders due to rank shifts; sell only for major milestones.</li>
+    <li><strong>Wire Minimum:</strong> Accumulate $5,000+ USD locally before wiring to Interactive Brokers (<strong>IBKR Pro – Tiered</strong>).</li>
+    <li><strong>Market Open Orders:</strong> Deploy the full net USD balance across 11 fractional orders via IBKR BasketTrader as soon as possible after the U.S. market opens.</li>
+  </ul>
+  <h3>Step 2 – Live S&amp;P 500 Sector Weights</h3>
+  <ul>
+    <li><strong>Proportional Split:</strong> Capture live market-cap weights for all <strong>11 GICS sectors</strong> on purchase day and normalize them to <strong>100.00%</strong>.</li>
+    <li><strong>Order Formula:</strong> <code>Sector_Order_USD = Net_Cleared_Balance_USD &times; Normalized_Sector_Weight</code>.</li>
+  </ul>
+  <h3>Step 3 – Multi-Authority Consensus Rubric (0–100 Scale)</h3>
+  <p>
+    Active S&amp;P 500 stocks in each sector are scored using three institutional rating sources normalized to a <strong>0–100 scale</strong>:
+  </p>
+  <ul>
+    <li>
+      <strong>1. Seeking Alpha Quant (33.33%):</strong> Daily sector-relative Valuation, Growth, Profitability, Momentum, and EPS Revisions (<code>1.00</code>–<code>5.00</code>).<br>
+      <code>SA_Score = MIN(100, MAX(0, (SA_Quant - 1) &times; 25))</code>
+    </li>
+    <li>
+      <strong>2. Morningstar Stars &amp; Moat (33.33%):</strong> Star rating (<code>1</code>–<code>5</code>) plus economic moat bonus (<code>Wide = +10</code>, <code>Narrow = +5</code>, <code>None = 0</code>).<br>
+      <code>MStar_Score = MIN(100, (Stars &times; 20) + Moat_Bonus)</code>
+    </li>
+    <li>
+      <strong>3. Zacks Rank &amp; VGM (33.33%):</strong> Zacks Rank (<code>#1</code>–<code>#5</code>) plus Value-Growth-Momentum grade adjustment (<code>A = 0</code>, <code>B = -5</code>, <code>C = -10</code>, <code>D = -15</code>, <code>F = -20</code>).<br>
+      <code>Zacks_Score = MIN(100, MAX(0, ((6 - Zacks_Rank) &times; 20) + VGM_Adjustment))</code>
+    </li>
+  </ul>
+  <p>
+    <strong>Winner Selection:</strong><br>
+    <code>Consensus_Score = (SA_Score + MStar_Score + Zacks_Score) / 3</code><br>
+    The highest-scoring S&amp;P 500 stock in each sector receives 100% of that sector's USD allocation. <em>(Tie-breaker: Wider Morningstar Moat, then higher Seeking Alpha Quant rating).</em>
+  </p>
+  <h3>Step 4 – Bull-Market Milestone Exits</h3>
+  <ul>
+    <li><strong>No Routine Rebalancing:</strong> Past winners are held indefinitely regardless of future rank shifts.</li>
+    <li><strong>Opportunistic Sales:</strong> Shares are sold only during bull-market conditions to fund major life milestones, starting with a <strong>$90,000 mortgage target</strong>.</li>
   </ul>
 </section>
 <hr>
 <section id=\"key-observations\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Key Observations</h2>
   <ul>
-    <li>
-      <strong>Early Drawdown Context:</strong> Prior concentrated picks posted a -21.76% XIRR (-$13,561.46 net profit / -29.28% Total ROI) through December 10, 2026, trailing passive benchmarks like QQQ (+9.73% XIRR / +$6,849.24), SPY (+7.78% XIRR / +$5,440.24), and DIA (+5.27% XIRR / +$3,653.53).
-    </li>
-    <li>
-      <strong>Pivot to 11-Sector Leaders:</strong> Transitioning to live market-cap-weighted purchases of the #1 company across all 11 sectors systematically dilutes early single-stock concentration risk (such as heavy early exposure to NVIDIA).
-    </li>
-    <li>
-      <strong>Friction &amp; Tax Efficiency:</strong> Holding past sector leaders indefinitely avoids unnecessary capital gains drag, while accumulating $4,000+ USD tranches in El Salvador caps international wire transfer costs near 1%.
-    </li>
+    <li><strong>Early Drawdown Context:</strong> Concentrated picks from late 2024 through December 2026 posted a -21.76% XIRR (-$13,561.46 net profit), trailing QQQ (+9.73%), SPY (+7.78%), and DIA (+5.27%).</li>
+    <li><strong>Consensus Factor Upgrade:</strong> Blending three institutional rating engines across all 11 sectors reduces single-stock risk while targeting high-ROIC compounders.</li>
+    <li><strong>Lower Friction Drag:</strong> Batching $5,000+ wires trims transfer costs to ~0.80%, while IBKR Pro (Tiered) keeps 11 fractional orders at $3.85 total.</li>
   </ul>
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 10 December 2026.</h2>
-  <p>A live ranking of the world's top 10 companies by market capitalization, illustrating macro market concentration and the largest equity leaders driving overall index weights.</p>
+  <p>Top 10 global companies by market capitalization, providing macro context on mega-cap concentration alongside our multi-factor sector winners.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 10 December 2026.</h2>
-  <p>A live ranking of the world's top 10 wealthiest individuals, offering broader context on how founder-led equity ownership aligns with dominant market-cap leadership.</p>
+  <p>Top 10 wealthiest individuals worldwide, illustrating long-term equity compounding and founder-led wealth creation.</p>
   <div id=\"richest-people\"></div>
   <hr>
   ";
