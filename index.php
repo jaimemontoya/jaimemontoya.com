@@ -305,7 +305,7 @@
 </section>
   <hr>
 <section id=\"key-observations\">  
-<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Hypothetical $5,000.00 Deployment: Stocks I Would Buy on 12 December 2026 (and Why)</h2>
+<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Hypothetical $5,000.00 Deployment: Stocks I Would Buy on 11 December 2026 (and Why)</h2>
 <table>
   <thead>
     <tr>
