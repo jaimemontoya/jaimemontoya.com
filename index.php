@@ -304,6 +304,109 @@
   </ul>
 </section>
   <hr>
+<section id=\"key-observations\">  
+<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Hypothetical $5,000.00 Deployment: Stocks I Would Buy on 12 December 2026 (and Why)</h2>
+<table>
+  <thead>
+    <tr>
+      <th>GICS Sector</th>
+      <th>Normalized Weight</th>
+      <th>USD Allocation ($5,000)</th>
+      <th>Selected Company (1 per Sector)</th>
+      <th>Why It Would Be Bought (Rubric Rationale)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Information Technology</td>
+      <td>33.27%</td>
+      <td>$1,663.34</td>
+      <td>Amphenol (APH)</td>
+      <td>Earned a Zacks Rank #1 (Strong Buy) in Dec 2026 from upward AI interconnect earnings revisions alongside strong SA Quant growth and profitability grades.</td>
+    </tr>
+    <tr>
+      <td>Financials</td>
+      <td>13.09%</td>
+      <td>$654.35</td>
+      <td>Invesco (IVZ)</td>
+      <td>Carries a Zacks Rank #1 (Strong Buy) driven by rising consensus EPS estimates, AUM inflows, and attractive valuation metrics on SA Quant.</td>
+    </tr>
+    <tr>
+      <td>Health Care</td>
+      <td>10.29%</td>
+      <td>$514.49</td>
+      <td>Zoetis (ZTS)</td>
+      <td>Holds a Morningstar Wide Economic Moat (+10 rubric bonus) while trading at an undervalued 4–5 Star discount with high SA Quant profitability.</td>
+    </tr>
+    <tr>
+      <td>Consumer Discretionary</td>
+      <td>10.29%</td>
+      <td>$514.49</td>
+      <td>Amazon.com (AMZN)</td>
+      <td>Combines a Morningstar Wide Moat rating with Top-10 SA Quant momentum/EPS revisions from AWS AI demand and retail margin expansion.</td>
+    </tr>
+    <tr>
+      <td>Communication Services</td>
+      <td>9.69%</td>
+      <td>$484.52</td>
+      <td>Alphabet (GOOGL)</td>
+      <td>Pairs a Morningstar Wide Economic Moat (+10 bonus) with top-decile profitability and earnings revision scores in Seeking Alpha Quant.</td>
+    </tr>
+    <tr>
+      <td>Industrials</td>
+      <td>8.29%</td>
+      <td>$414.59</td>
+      <td>TransDigm Group (TDG)</td>
+      <td>Rated a Morningstar 4-Star Wide-Moat aerospace leader, giving it strong MStar_Score points plus durable ROIC and pricing power.</td>
+    </tr>
+    <tr>
+      <td>Consumer Staples</td>
+      <td>5.89%</td>
+      <td>$294.71</td>
+      <td>Campbell's (CPB)</td>
+      <td>Highlighted by Morningstar in Dec 2026 as a 5-Star undervalued stock (100 base MStar points before moat) trading at a steep discount to fair value.</td>
+    </tr>
+    <tr>
+      <td>Energy</td>
+      <td>3.50%</td>
+      <td>$174.83</td>
+      <td>APA Corporation (APA)</td>
+      <td>Added to the Zacks Rank #1 (Strong Buy) list on Dec 11, 2026 following a +22.1% surge in consensus earnings estimates and strong value grades.</td>
+    </tr>
+    <tr>
+      <td>Utilities</td>
+      <td>2.10%</td>
+      <td>$104.90</td>
+      <td>NextEra Energy (NEE)</td>
+      <td>Blends a Morningstar Narrow Moat (+5 bonus) and regulated renewable cash-flow growth with solid long-term earnings visibility.</td>
+    </tr>
+    <tr>
+      <td>Real Estate</td>
+      <td>1.90%</td>
+      <td>$94.91</td>
+      <td>Prologis (PLD)</td>
+      <td>Dominant global logistics REIT scale supports a Morningstar moat bonus and steady funds-from-operations (FFO) growth relative to peers.</td>
+    </tr>
+    <tr>
+      <td>Materials</td>
+      <td>1.70%</td>
+      <td>$84.92</td>
+      <td>Ecolab (ECL)</td>
+      <td>Named to Morningstar's Dec 2026 Best Growth Stocks list with a Wide Economic Moat (+10 bonus) and Exemplary capital allocation.</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th>Total</th>
+      <th>100.00%</th>
+      <th>$5,000.00</th>
+      <th>11 Companies Total</th>
+      <th>100% of each sector's allocation goes to its single top-scoring S&amp;P 500 stock</th>
+    </tr>
+  </tfoot>
+</table>
+</section>
+  <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 10 December 2026.</h2>
   <p>Top 10 global companies by market capitalization, providing macro context on mega-cap concentration alongside our multi-factor sector winners.</p>
   <div id=\"richest-company\"></div>
