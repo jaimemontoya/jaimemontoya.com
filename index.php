@@ -409,11 +409,11 @@
 </section>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest companies in the world by market capitalization, last updated 11 December 2026.</h2>
-  <p>Top 10 global companies by market capitalization, providing macro context on mega-cap concentration alongside our multi-factor sector winners.</p>
+  <p>Top 10 global companies ranked by market capitalization, offering a snapshot of the world's largest publicly traded corporations and overall market concentration.</p>
   <div id=\"richest-company\"></div>
   <hr>
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Richest people, last updated 11 December 2026.</h2>
-  <p>Top 10 wealthiest individuals worldwide, illustrating long-term equity compounding and founder-led wealth creation.</p>
+  <p>Top 10 wealthiest individuals worldwide, providing a snapshot of global net worth rankings and major corporate ownership.</p>
   <div id=\"richest-people\"></div>
   <hr>
   ";
