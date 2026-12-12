@@ -7,7 +7,7 @@
 <p>To outperform index ETFs (QQQ, SPY, DIA) through a live, real-money portfolio experiment with individual stocks.</p>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Vision</h2>
 <p>To demonstrate that disciplined individual stock selection can beat passive indexing over a lifetime.</p>
-<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
+<!--<h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Goals</h2>
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
   <li><strong>Sector Alignment:</strong> Match live S&amp;P 500 GICS weights across all 11 sectors on every purchase.</li>
     <li><strong>Consensus Selection:</strong> Buy the top-scoring S&amp;P 500 stock per sector using an objective ensemble rubric (Seeking Alpha Quant, Morningstar, and Zacks).</li>
@@ -17,7 +17,7 @@
 <ul style=\"margin: 0.5rem 0 1.5rem 0; padding-left: 1.25rem; line-height: 1.6;\">
   <li><strong>$5,000+ Batches:</strong> Save at least $5,000 USD locally before wiring to Interactive Brokers (IBKR Pro – Tiered) to keep transfer drag near 0.80% and 11-trade commissions at $3.85.</li>
   <li><strong>Milestone Exits Only:</strong> Avoid routine turnover and liquidate only during bull markets for major goals, such as a $90,000 mortgage payoff or graduate degree.</li>
-</ul>
+</ul>-->
 <section id=\"about-jaime-montoya\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">About Jaime Montoya</h2>
   <p>
@@ -250,7 +250,7 @@
   <hr>
   <div id=\"jaime-montoya-capital\"></div>
   <hr>
-<section id=\"methodology\">
+<!--<section id=\"methodology\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
   <p>
     Every deployment follows a deterministic, rules-based process so any human or AI auditor can reproduce the exact 11-stock order list on execution day.
@@ -404,7 +404,7 @@
       <th>100% of each sector's allocation goes to its single top-scoring S&amp;P 500 stock</th>
     </tr>
   </tfoot>
-</table>
+</table>-->
 <!-- Credits: https://share.google/aimode/tl0e6PTTpKwcNpvnx -->
 </section>
   <hr>
