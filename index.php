@@ -174,9 +174,9 @@
                 <tr> 
                     <td class=\"font-bold\">Jaime Montoya's stock portfolio</td> 
                     <td class=\"font-bold\">$46,323.37</td> 
-                    <td class=\"font-bold\">-$6,999.44</td> 
-                    <td class=\"font-bold\">-15.11%</td> 
-                    <td class=\"font-bold\">-22.16%</td> 
+                    <td class=\"font-bold\">-$13,009.77</td> 
+                    <td class=\"font-bold\">-28.08%</td> 
+                    <td class=\"font-bold\">-39.93%</td> 
                 </tr> 
                 <tr> 
                     <td class=\"indent-sub\">&bull; <strong>NVIDIA (NVDA) Total</strong></td> 
@@ -209,23 +209,23 @@
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">NASDAQ-100 (QQQ)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$196.95</td> 
-                    <td class=\"font-bold\">+0.43%</td> 
-                    <td class=\"font-bold\">+0.64%</td> 
+                    <td class=\"font-bold\">+$123.77</td> 
+                    <td class=\"font-bold\">+0.27%</td> 
+                    <td class=\"font-bold\">+0.37%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">S&P 500 (SPY)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$418.70</td> 
-                    <td class=\"font-bold\">+0.90%</td> 
-                    <td class=\"font-bold\">+1.36%</td> 
+                    <td class=\"font-bold\">+$1,136.19</td> 
+                    <td class=\"font-bold\">+2.45%</td> 
+                    <td class=\"font-bold\">+3.42%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">Dow Jones (DIA)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$123.51</td> 
-                    <td class=\"font-bold\">+0.27%</td> 
-                    <td class=\"font-bold\">+0.40%</td> 
+                    <td class=\"font-bold\">+$173.51</td> 
+                    <td class=\"font-bold\">+0.37%</td> 
+                    <td class=\"font-bold\">+0.52%</td> 
                 </tr> 
             </tbody> 
         </table> 
