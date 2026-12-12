@@ -87,9 +87,9 @@
     <td style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">S&P 500 (SPY): <span class=\"cod\">$5,440.24</span></td>
     <td style=\"border: 1px solid #0f0; padding: 10px; text-align: center;\">Dow Jones (DIA): <span class=\"cod\">$3,653.53</span></td>
   </tr>
-</table>-->
+</table>
 <div id=\"net-profit\"></div>
-<hr>
+<hr>-->
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Stock Investments from 12 November 2024 to 11 December 2026 versus hypothetical investments of the same amounts on NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA).</h2>
 
 <!-- Isolated Terminal Style Table Container Start --> 
