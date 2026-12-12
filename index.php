@@ -249,8 +249,8 @@
   </ul>
   <hr>
   <div id=\"jaime-montoya-capital\"></div>
-  <hr>
-<!--<section id=\"methodology\">
+  <!--<hr>
+<section id=\"methodology\">
   <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Strategy & Methodology</h2>
   <p>
     Every deployment follows a deterministic, rules-based process so any human or AI auditor can reproduce the exact 11-stock order list on execution day.
