@@ -603,25 +603,25 @@ The Wall Street Journal				PASSED
 
 32. items
 
-1st.      -- 14. From December 12, 2024 to ?: UCSS Board: 1803h. 58m. 42s.																	MODIFIED!
-2nd.      -- 1. From July 16, 2024 to ?: Team International: 1582h. 06m. 36s.																MODIFIED!
-3th.      -- 30. From 11 May 2026 to ?: Reading business/economics subscriptions: 462h. 00m. 52s.											MODIFIED!
-4rd.      -- 2. From July 16, 2024 to ?: jaimemontoya.com: 443h. 21m. 16s.																	MODIFIED!
-5th.      -- 18. From 4 Feb 2025 to ?: Personal finance software: 249h. 37m. 28s.															MODIFIED!
+1st.      -- 14. From December 12, 2024 to ?: UCSS Board: 1808h. 07m. 57s.																	MODIFIED!
+2nd.      -- 1. From July 16, 2024 to ?: Team International: 1586h. 28m. 47s.																MODIFIED!
+3th.      -- 30. From 11 May 2026 to ?: Reading business/economics subscriptions: 468h. 19m. 49s.											MODIFIED!
+4rd.      -- 2. From July 16, 2024 to ?: jaimemontoya.com: 444h. 14m. 03s.																	MODIFIED!
+5th.      -- 18. From 4 Feb 2025 to ?: Personal finance software: 250h. 08m. 14s.															MODIFIED!
 6th.      -- 3. From July 16, 2024 to ?: unionchurchss.org & UCSS Board Total: 223h. 42m.
-7th.      -- 7. From September 4, 2024 to ?: Cupon Club: 188h. 58m. 42s.
-8th.      -- 13. From December 12, 2024 to ?: UCSS Children's Ministry 168h. 46m. 10s.
+7th.      -- 7. From September 4, 2024 to ?: Cupon Club: 192h. 44m. 32s.
+8th.      -- 13. From December 12, 2024 to ?: UCSS Children's Ministry 169h. 01m. 19s.
 9th.      -- 20. From 28 Mar 2025 to ?: Wedding & honeymoon & anniversary: 72h. 32m. 06s.
 10th.     -- 16. From Jan 15, 2025 to ?: Adult Bible teaching: 78h. 55m. 18s.																MODIFIED!
 11th.     -- 27. From 22 October 2025 to ?: Bible study as a student: 75h 10m. 59s.															MODIFIED!
-12th.     -- 23. From 28 June 2025 to ?: Cleaning, ordering, & house maintenance: 58h. 27m. 49s.											MODIFIED!
+12th.     -- 23. From 28 June 2025 to ?: Cleaning, ordering, & house maintenance: 58h. 57m. 49s.											MODIFIED!
 13th.     -- 5. From August 22, 2024 to ?: Coursera: 52h. 19m. 15s.																			MODIFIED!
 14th.     -- 15. From December 17, 2024 to ?: unionchurchss.org & info@unionchurchss.org: 51h. 55m. 59s.									MODIFIED!
 15th.     -- 19. From 5 Mar 2025 to ?: International Christian Montessori Institute web systems: 17h. 57m. 08s.
-16th.     -- 25. From 18 August 2025 to ?: Couples devotional with Gabriela: 14h. 30m. 54s.													MODIFIED!
-17th.     -- 24. From 10 July 2025 to ?: Car repair & maintenance: Total 14h. 25m. 25s.														MODIFIED!
-18th.     -- 8. From October 30, 2024 to ?: mfh-elsalvador.org: 12h. 44m. 59s.																MODIFIED!
-19th.     -- 28. From 5 November 2025 to ?: UCSS sound board & worship team: 11h. 52m. 17s.													MODIFIED!
+16th.     -- 28. From 5 November 2025 to ?: UCSS sound board & worship team: 15h. 22m. 17s.													MODIFIED!
+15th.     -- 25. From 18 August 2025 to ?: Couples devotional with Gabriela: 14h. 30m. 54s.													MODIFIED!
+18th.     -- 24. From 10 July 2025 to ?: Car repair & maintenance: Total 14h. 25m. 25s.														MODIFIED!
+19th.     -- 8. From October 30, 2024 to ?: mfh-elsalvador.org: 12h. 44m. 59s.																MODIFIED!
 20th.	  -- 31. From August 3, 2026 to ?: unionchurchss.org: 10h. 38m. 10s.																MODIFIED!
 21th.     -- 29. From 20 March 2026 to ?: The Expanded Bible devotional!: 8h. 51m. 41s.														MODIFIED!
 22st.     -- 10. From December 10, 2024 to ?: Prayer: 4h. 11m. 57s.
@@ -635,4 +635,3 @@ The Wall Street Journal				PASSED
 30th.     -- 4. From July 23, 2024 to ?: Freelancing consulting services with Carlos Alvarenga Total: 1h. 11m.
 31th.     -- 22. From 28 June 2025 to ?: Objective 1.2: 1h. 3m. 37s.
 32th.	  -- 32. From 19 October 2026 to ?: Writing "Beating the market book": 0h. 55m. 25s.												MODIFIED!
- 
