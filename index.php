@@ -174,23 +174,23 @@
                 <tr> 
                     <td class=\"font-bold\">Jaime Montoya's stock portfolio</td> 
                     <td class=\"font-bold\">$46,323.37</td> 
-                    <td class=\"font-bold\">-$13,909.73</td> 
-                    <td class=\"font-bold\">-30.03%</td> 
-                    <td class=\"font-bold\">-22.25%</td> 
+                    <td class=\"font-bold\">-$15,408.82</td> 
+                    <td class=\"font-bold\">-33.26%</td> 
+                    <td class=\"font-bold\">-24.93%</td> 
                 </tr> 
                 <tr> 
                     <td class=\"indent-sub\">&bull; <strong>NVIDIA (NVDA) Total</strong></td> 
                     <td class=\"font-italic\">$39,619.36</td> 
-                    <td class=\"font-italic\">-$13,453.12</td> 
-                    <td class=\"font-italic\">-33.96%</td> 
-                    <td class=\"font-italic\">-41.82%</td> 
+                    <td class=\"font-italic\">-$14,874.98</td> 
+                    <td class=\"font-italic\">-37.54%</td> 
+                    <td class=\"font-italic\">-46.31%</td> 
                 </tr> 
                 <tr> 
                     <td class=\"indent-sub\">&bull; <strong>Apple (AAPL) Total</strong></td> 
                     <td class=\"font-italic\">$6,445.21</td> 
-                    <td class=\"font-italic\">-$451.66</td> 
-                    <td class=\"font-italic\">-7.01%</td> 
-                    <td class=\"font-italic\">-56.34%</td> 
+                    <td class=\"font-italic\">-$528.89</td> 
+                    <td class=\"font-italic\">-8.21%</td> 
+                    <td class=\"font-italic\">-62.34%</td> 
                 </tr> 
                 <tr> 
                     <td class=\"indent-sub\">&bull; <strong>Amazon (AMZN) Total</strong></td> 
@@ -209,23 +209,23 @@
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">NASDAQ-100 (QQQ)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$8,097.28</td> 
-                    <td class=\"font-bold\">+17.48%</td> 
-                    <td class=\"font-bold\">+11.39%</td> 
+                    <td class=\"font-bold\">+$6,465.40</td> 
+                    <td class=\"font-bold\">+13.96%</td> 
+                    <td class=\"font-bold\">+8.98%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">S&P 500 (SPY)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$6,113.28</td> 
-                    <td class=\"font-bold\">+13.20%</td> 
-                    <td class=\"font-bold\">+8.68%</td> 
+                    <td class=\"font-bold\">+$4,437.49</td> 
+                    <td class=\"font-bold\">+9.58%</td> 
+                    <td class=\"font-bold\">+6.23%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">Dow Jones (DIA)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$3,935.58</td> 
-                    <td class=\"font-bold\">+8.50%</td> 
-                    <td class=\"font-bold\">+5.64%</td> 
+                    <td class=\"font-bold\">+$2,410.79</td> 
+                    <td class=\"font-bold\">+5.20%</td> 
+                    <td class=\"font-bold\">+3.42%</td> 
                 </tr> 
             </tbody> 
         </table> 
