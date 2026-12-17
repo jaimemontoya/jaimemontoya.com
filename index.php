@@ -209,23 +209,23 @@
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">NASDAQ-100 (QQQ)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">+$305.52</td> 
-                    <td class=\"font-bold\">+0.66%</td> 
-                    <td class=\"font-bold\">+0.91%</td> 
+                    <td class=\"font-bold\">+$295.18</td> 
+                    <td class=\"font-bold\">+0.64%</td> 
+                    <td class=\"font-bold\">+0.87%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">S&P 500 (SPY)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">-$298.54</td> 
-                    <td class=\"font-bold\">-0.64%</td> 
-                    <td class=\"font-bold\">-0.89%</td> 
+                    <td class=\"font-bold\">-$196.18</td> 
+                    <td class=\"font-bold\">-0.42%</td> 
+                    <td class=\"font-bold\">-0.58%</td> 
                 </tr> 
                 <tr class=\"row-hypothetical\"> 
                     <td class=\"font-bold\">Dow Jones (DIA)</td> 
                     <td>$46,323.37</td> 
-                    <td class=\"font-bold\">-$1,051.89</td> 
-                    <td class=\"font-bold\">-2.27%</td> 
-                    <td class=\"font-bold\">-3.12%</td> 
+                    <td class=\"font-bold\">-$914.98</td> 
+                    <td class=\"font-bold\">-1.98%</td> 
+                    <td class=\"font-bold\">-2.72%</td> 
                 </tr> 
             </tbody> 
         </table> 
