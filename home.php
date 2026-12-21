@@ -1268,7 +1268,10 @@ class HomePage extends Page
 	echo "\t\t\t\t\t[new Date(2026, 11 , 14), 37006.96],\n";
 	echo "\t\t\t\t\t[new Date(2026, 11 , 15), 35507.87],\n";
 	echo "\t\t\t\t\t[new Date(2026, 11 , 16), 37921.19],\n";
-	echo "\t\t\t\t\t[new Date(2026, 11 , 17), 39601.3]\n";
+	echo "\t\t\t\t\t[new Date(2026, 11 , 17), 39601.3],\n";
+	echo "\t\t\t\t\t[new Date(2026, 11 , 18), 40986.77],\n";
+	echo "\t\t\t\t\t[new Date(2026, 11 , 19), 39601.3],\n";
+	echo "\t\t\t\t\t[new Date(2026, 11 , 20), 41013.86]\n";
     echo "\t\t\t\t]);\n";
     echo "\t\t\t\tvar options = {\n";
     echo "\t\t\t\t\t'title':'Jaime Montoya\'s net worth from 5 May 2024 to 20 December 2026.',\n";
