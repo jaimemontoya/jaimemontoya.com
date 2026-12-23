@@ -6,7 +6,7 @@
 
   <main>
     <section>
-      <h2>1. Overview &amp; Core Edge</h2>
+      <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">1. Overview &amp; Core Edge</h2>
       <p>
         Instead of buying passive index ETFs that charge ongoing management fees and hold hundreds of average companies,
         <strong>The Two-Tier GICS Allocation Framework</strong> operates as an <strong>Extract-Transform-Load (ETL) pipeline</strong>
@@ -14,7 +14,7 @@
         <strong>#1 global market-cap leaders</strong> across the <strong>25 official GICS Industry Groups</strong>.
       </p>
 
-      <h3>Why the 25 Industry Groups?</h3>
+      <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Why the 25 Industry Groups?</h3>
       <p>
         Using the 25 official GICS Industry Groups (the middle tier between the 11 broad Sectors and 74 granular Industries)
         solves two classic portfolio problems:
@@ -26,20 +26,20 @@
     </section>
 
     <section>
-      <h2>2. Round 1: Building the Sector Foundation</h2>
+      <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">2. Round 1: Building the Sector Foundation</h2>
       <p>
         Every portfolio begins Round 1 by establishing a foothold across all <strong>11 GICS Sectors</strong> using each
         sector's single #1 overall market-cap leader. Investors choose the entry track that matches how their capital is deployed:
       </p>
 
-      <h3>Track A: Lump-Sum Entry (Starting with an Existing Chunk of Capital)</h3>
+      <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Track A: Lump-Sum Entry (Starting with an Existing Chunk of Capital)</h3>
       <p><em>Best for investors deploying an existing cash reserve or rolling over a lump sum.</em></p>
       <ol>
         <li><strong>Deploy Proportionally on Day 1:</strong> Allocate your initial capital simultaneously across all 11 sector leaders according to each sector's current benchmark weight (e.g., S&amp;P 500 sector weights).</li>
         <li><strong>Instant Handoff:</strong> Round 1 finishes immediately upon initial deployment. Every subsequent contribution enters Round 2.</li>
       </ol>
 
-      <h3>Track B: Cash-Flow Entry (Starting from Scratch with Paycheck Tranches)</h3>
+      <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Track B: Cash-Flow Entry (Starting from Scratch with Paycheck Tranches)</h3>
       <p><em>Best for investors building a portfolio from $0 through recurring deposits.</em></p>
       <ol>
         <li><strong>Deploy Sequentially (One Sector per Tranche):</strong> Rank the 11 GICS Sectors from largest benchmark weight to smallest. Invest 100% of each incoming cash tranche into the #1 leader of the highest-weighted unrepresented sector.</li>
@@ -57,14 +57,14 @@
     </section>
 
     <section>
-      <h2>3. Round 2+: The Infinite Industry-Group Loop</h2>
+      <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">3. Round 2+: The Infinite Industry-Group Loop</h2>
       <p>
         From Round 2 onward, <strong>rebalancing happens strictly through new cash inflows</strong>&mdash;you never sell
         winners to buy losers. Every time you add a new contribution tranche, execute this two-tier algorithm to deploy
         <strong>100% of that tranche into a single stock</strong>:
       </p>
 
-      <h3>Tier 1: Select the Most Underweight Sector</h3>
+      <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Tier 1: Select the Most Underweight Sector</h3>
       <p>Compute the dollar gap for each of the 11 GICS Sectors based on your portfolio's value after adding the new cash:</p>
       <pre><code>New_Portfolio_Total = Current_Portfolio_Value + New_Cash_Tranche
 Sector_Gap_($) = (New_Portfolio_Total * Target_Sector_Weight) - Current_Sector_Value</code></pre>
@@ -72,7 +72,7 @@ Sector_Gap_($) = (New_Portfolio_Total * Target_Sector_Weight) - Current_Sector_V
         <li><strong>Rule:</strong> Select the <strong>Winning Sector</strong> with the largest positive dollar shortfall.</li>
       </ul>
 
-      <h3>Tier 2: Select the Most Underweight Industry Group</h3>
+      <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Tier 2: Select the Most Underweight Industry Group</h3>
       <p>Evaluate only the official GICS Industry Groups inside that <strong>Winning Sector</strong> and their #1 market-cap leaders:</p>
       <ol>
         <li>
@@ -89,7 +89,7 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
         </li>
       </ol>
 
-      <h3>Why Smaller Sectors Wait in Round 2 (And Why That Is a Feature)</h3>
+      <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Why Smaller Sectors Wait in Round 2 (And Why That Is a Feature)</h3>
       <p>
         In a market-cap-weighted index, sector sizes are heavily asymmetric: mega-sectors like Information Technology
         (~34%) and Financials (~13%) outweigh smaller sectors like Materials, Real Estate, and Utilities (~1.6%&ndash;2.1%)
@@ -110,7 +110,7 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
     </section>
 
     <section>
-      <h2>4. Master Reference Table: 11 GICS Sectors &amp; 25 Industry Groups</h2>
+      <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">4. Master Reference Table: 11 GICS Sectors &amp; 25 Industry Groups</h2>
       <p>
         This structural map covers 100% of the public equity market across all <strong>11 GICS Sectors</strong> and
         <strong>25 Industry Groups</strong>, pairing each group with its #1 global/U.S.-accessible market-cap leader.
@@ -294,7 +294,7 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
     </section>
 
     <section>
-      <h2>5. How This Framework Beats the Market Over Decades</h2>
+      <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">5. How This Framework Beats the Market Over Decades</h2>
       <p>
         Over a 10-to-40-year horizon, this system is engineered to outperform major passive benchmarks&mdash;the
         <strong>S&amp;P 500 (SPY)</strong>, <strong>NASDAQ-100 (QQQ)</strong>, and
@@ -329,7 +329,7 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
     </section>
 
     <section>
-      <h2>6. Execution Guardrails</h2>
+      <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">6. Execution Guardrails</h2>
       <ul>
         <li>
           <strong>Batch Contributions to Cut Friction:</strong> Maintain an untouched operating cash buffer. Accumulate
