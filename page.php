@@ -85,7 +85,7 @@ class Page
 	echo "
 <p style=\"margin: 0.35rem 0 0.25rem 0; font-size: 1.15rem; font-weight: 600; color: #0f0!important; line-height: 1.4;\">Open-book investing: Tracking my race against the market.</p>
 <p style=\"margin: 0 0 1.5rem 0; font-size: 0.95rem; font-weight: 400; color: #0f0!important; line-height: 1.4;\">Live portfolio performance benchmarked against the S&amp;P 500, NASDAQ-100, and Dow Jones.<br>
-Powered by <a href=\"/about/\" style=\"color: #fff !important; background: transparent !important;\" onmouseover=\"this.style.cssText='color:#fff!important;background:transparent!important;'\">The Two-Tier GICS Allocation Framework</a>.
+Powered by <span class=\"cod\"><a href=\"/about/\" style=\"color: #fff !important; background: transparent !important;\" onmouseover=\"this.style.cssText='color:#fff!important;background:transparent!important;'\">The Two-Tier GICS Allocation Framework</a></span>.
 </p>
     ";
     echo "\t\t</header>\n";
