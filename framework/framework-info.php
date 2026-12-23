@@ -6,8 +6,8 @@
 
   <main>
     <p class=\"page-dates\">
-      Published: <time datetime=\"2026-12-23\">23 December 2026</time> &middot;
-      Last updated: <time datetime=\"2026-12-23\">23 December 2026</time>
+      Published: <time datetime=\"2026-12-23\">Wed Dec 23 13:17:13 2026 -0600</time> &middot;
+      Last updated: <time datetime=\"2026-12-23\">Wed Dec 23 13:17:13 2026 -0600</time>
     </p>
     <section>
       <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">1. Overview &amp; Core Edge</h2>
