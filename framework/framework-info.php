@@ -339,10 +339,12 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
           surplus cash until your contribution tranche is large enough that any transfer or brokerage fees represent
           less than <strong>0.50%&ndash;1.00%</strong> of the deposit.
         </li>
-        <li>
-          <strong>Broker Compatibility:</strong> Track A works best on brokerages offering <strong>fractional shares</strong>
-          and <strong>$0 commissions</strong> so smaller sector weights (~1.5%&ndash;2%) can be bought accurately. Track B
-          works cleanly on <strong>any brokerage</strong>, including international accounts with whole-share minimums or flat wire fees.
+		<li>
+          <strong>Broker Compatibility:</strong> Track A and Track C work best on brokerages offering
+          <strong>fractional shares</strong> and <strong>$0 commissions</strong> so smaller sector weights
+          (~1.5%&ndash;2% in Track A) and sub-1% industry group weights (~0.2%&ndash;0.5% in Track C) can be bought
+          accurately. Track B works cleanly on <strong>any brokerage</strong>, including international accounts with
+          whole-share minimums or flat wire fees.
         </li>
         <li>
           <strong>Dynamic Leadership Updates:</strong> If a #1 industry leader is ever dethroned in market capitalization
