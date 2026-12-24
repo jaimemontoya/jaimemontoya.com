@@ -119,7 +119,7 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
         <strong>25 Industry Groups</strong>, pairing each group with its #1 global/U.S.-accessible market-cap leader.
         <em>(Representative snapshot as of 24 December 2026. Always verify live sector weights and #1 market-cap rankings at the time of each contribution.)</em>
       </p>
-	  <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Quick Notes on the Numbers</h3>
+	  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Quick Notes on the Numbers</h3>
       <ul>
         <li>
           <strong>Column 1 Percentages:</strong> Reflect S&amp;P 500 GICS sector weights as of <strong>24 December 2026</strong> (summing to <strong>100.00%</strong>).
