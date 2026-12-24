@@ -37,7 +37,7 @@ class Page
   }
   public function DisplayGoogleAdSense()
   {
-    echo "\t\t<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7783699462803040\" crossorigin=\"anonymous\"></script>";
+    //echo "\t\t<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7783699462803040\" crossorigin=\"anonymous\"></script>";
   }
   public function DisplayFontAwesome()
   {
