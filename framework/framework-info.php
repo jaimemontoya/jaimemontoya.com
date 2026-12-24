@@ -117,10 +117,9 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
       <p>
         This structural map covers 100% of the public equity market across all <strong>11 GICS Sectors</strong> and
         <strong>25 Industry Groups</strong>, pairing each group with its #1 global/U.S.-accessible market-cap leader.
-        <em>(Note: Always verify live sector weights and #1 market-cap rankings at the time of each contribution.)</em>
+        <em>(Representative snapshot as of 24 December 2026. Always verify live sector weights and #1 market-cap rankings at the time of each contribution.)</em>
       </p>
-
-      <table>
+            <table>
         <thead>
           <tr>
             <th>GICS Sector</th>
@@ -132,168 +131,169 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
         </thead>
         <tbody>
           <tr>
-            <td rowspan=\"3\">Information Technology</td>
+            <td rowspan=\"3\">Information Technology (33.70%)</td>
             <td>1</td>
-            <td>Technology Hardware &amp; Equipment</td>
+            <td>Technology Hardware &amp; Equipment (42.27%)</td>
             <td>Apple (AAPL)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>2</td>
-            <td>Semiconductors &amp; Semiconductor Equipment</td>
+            <td>Semiconductors &amp; Semiconductor Equipment (28.70%)</td>
             <td>NVIDIA (NVDA)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
             <td>3</td>
-            <td>Software &amp; Services</td>
+            <td>Software &amp; Services (29.03%)</td>
             <td>Microsoft (MSFT)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td rowspan=\"3\">Financials</td>
+            <td rowspan=\"3\">Financials (12.77%)</td>
             <td>4</td>
-            <td>Financial Services</td>
+            <td>Financial Services (56.48%)</td>
             <td>Berkshire Hathaway (BRK-B)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>5</td>
-            <td>Banks</td>
+            <td>Banks (37.29%)</td>
             <td>JPMorgan Chase (JPM)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
             <td>6</td>
-            <td>Insurance</td>
+            <td>Insurance (6.23%)</td>
             <td>Chubb Ltd. (CB) / Progressive (PGR)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td rowspan=\"4\">Consumer Discretionary</td>
+            <td rowspan=\"4\">Consumer Discretionary (10.58%)</td>
             <td>7</td>
-            <td>Consumer Discretionary Distribution &amp; Retail</td>
+            <td>Consumer Discretionary Distribution &amp; Retail (60.20%)</td>
             <td>Amazon.com (AMZN)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>8</td>
-            <td>Automobiles &amp; Components</td>
+            <td>Automobiles &amp; Components (31.73%)</td>
             <td>Tesla (TSLA)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
             <td>9</td>
-            <td>Consumer Services</td>
+            <td>Consumer Services (4.10%)</td>
             <td>McDonald's (MCD)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
             <td>10</td>
-            <td>Consumer Durables &amp; Apparel</td>
+            <td>Consumer Durables &amp; Apparel (3.98%)</td>
             <td>NIKE (NKE) / LVMH (ADR)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td rowspan=\"2\">Health Care</td>
+            <td rowspan=\"2\">Health Care (10.01%)</td>
             <td>11</td>
-            <td>Pharmaceuticals, Biotechnology &amp; Life Sciences</td>
+            <td>Pharmaceuticals, Biotechnology &amp; Life Sciences (80.02%)</td>
             <td>Eli Lilly (LLY)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>12</td>
-            <td>Health Care Equipment &amp; Services</td>
+            <td>Health Care Equipment &amp; Services (19.98%)</td>
             <td>UnitedHealth Group (UNH)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td rowspan=\"2\">Communication Services</td>
+            <td rowspan=\"2\">Communication Services (10.17%)</td>
             <td>13</td>
-            <td>Media &amp; Entertainment</td>
+            <td>Media &amp; Entertainment (94.33%)</td>
             <td>Alphabet (GOOG)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>14</td>
-            <td>Telecommunication Services</td>
+            <td>Telecommunication Services (5.67%)</td>
             <td>Verizon (VZ)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td rowspan=\"3\">Industrials</td>
+            <td rowspan=\"3\">Industrials (8.11%)</td>
             <td>15</td>
-            <td>Capital Goods</td>
+            <td>Capital Goods (55.50%)</td>
             <td>GE Aerospace (GE)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>16</td>
-            <td>Transportation</td>
+            <td>Transportation (25.90%)</td>
             <td>Union Pacific (UNP) / Uber (UBER)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
             <td>17</td>
-            <td>Commercial &amp; Professional Services</td>
+            <td>Commercial &amp; Professional Services (18.60%)</td>
             <td>Automatic Data Processing (ADP)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td rowspan=\"3\">Consumer Staples</td>
+            <td rowspan=\"3\">Consumer Staples (5.64%)</td>
             <td>18</td>
-            <td>Consumer Staples Distribution &amp; Retail</td>
+            <td>Consumer Staples Distribution &amp; Retail (54.71%)</td>
             <td>Walmart (WMT)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>19</td>
-            <td>Food, Beverage &amp; Tobacco</td>
+            <td>Food, Beverage &amp; Tobacco (22.55%)</td>
             <td>Coca-Cola (KO)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
             <td>20</td>
-            <td>Household &amp; Personal Products</td>
+            <td>Household &amp; Personal Products (22.74%)</td>
             <td>Procter &amp; Gamble (PG)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td>Energy</td>
+            <td>Energy (3.47%)</td>
             <td>21</td>
-            <td>Energy</td>
+            <td>Energy (100.00%)</td>
             <td>Exxon Mobil (XOM)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
-            <td>Utilities</td>
+            <td>Utilities (2.04%)</td>
             <td>22</td>
-            <td>Utilities</td>
+            <td>Utilities (100.00%)</td>
             <td>NextEra Energy (NEE)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
-            <td rowspan=\"2\">Real Estate</td>
+            <td rowspan=\"2\">Real Estate (1.87%)</td>
             <td>23</td>
-            <td>Equity Real Estate Investment Trusts (REITs)</td>
+            <td>Equity Real Estate Investment Trusts (REITs) (82.80%)</td>
             <td>Welltower (WELL)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
           <tr>
             <td>24</td>
-            <td>Real Estate Management &amp; Development</td>
+            <td>Real Estate Management &amp; Development (17.20%)</td>
             <td>CBRE Group (CBRE)</td>
             <td>Enters in Round 2</td>
           </tr>
           <tr>
-            <td>Materials</td>
+            <td>Materials (1.62%)</td>
             <td>25</td>
-            <td>Materials</td>
+            <td>Materials (100.00%)</td>
             <td>Linde (LIN)</td>
             <td>Round 1 Sector Leader</td>
           </tr>
         </tbody>
       </table>
+
     </section>
 
     <section>
