@@ -42,16 +42,21 @@
         <li><strong>Deploy Sequentially (One Sector per Tranche):</strong> Rank the 11 GICS Sectors from largest benchmark weight to smallest. Invest 100% of each incoming cash tranche into the #1 leader of the highest-weighted unrepresented sector.</li>
         <li><strong>11-Tranche Handoff:</strong> Once all 11 sectors hold 1 stock, Round 1 is complete. The 12th contribution tranche initiates Round 2.</li>
       </ol>
+	  
+	  <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Track C: Static Lump-Sum Entry (All 25 Industry Leaders)</h3>
+      <p><em>Best for retirees or windfall recipients (e.g., home sale or inheritance) unlikely to add regular future cash.</em></p>
+      <ol>
+        <li><strong>Deploy Across All 25 Leaders on Day 1:</strong> Multiply each sector's weight by each leader's intra-sector share (<code>Target_Sector_Weight * Industry_Group_Share</code>) to fund every group immediately.</li>
+        <li><strong>Full-Roster Handoff:</strong> All 25 positions start active on Day 1; any occasional cash or dividends still flow through Round 2.</li>
+      </ol>
 
       <aside class=\"callout\">
         <p><strong>The Golden Handoff Rule (Round 1 &rarr; Round 2)</strong></p>
         <p>
-          Regardless of whether you enter via Track A or Track B, each of your 11 Round 1 stocks
-          <strong>automatically counts as your starting position</strong> inside its respective
-          <strong>home GICS Industry Group</strong>. The remaining <strong>14 GICS Industry Groups begin Round 2 at $0.00</strong>.
+          <strong>Tracks A &amp; B</strong> enter Round 2 with 11 starting stocks (1 per sector) and the remaining 14 GICS Industry Groups (out of 25 total) at $0.00.
+          <strong>Track C</strong> enters Round 2 with all 25 GICS Industry Groups already funded on Day 1.
         </p>
       </aside>
-    </section>
 
     <section>
       <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">3. Round 2+: The Infinite Industry-Group Loop</h2>
