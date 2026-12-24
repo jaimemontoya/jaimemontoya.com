@@ -98,10 +98,11 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
         by more than 15-to-1.
       </p>
       <ul>
-        <li>
-          <strong>Self-Correcting Weights:</strong> Whether you entered proportionally (Track A) or sequentially (Track B),
-          one Round 1 position satisfies the target weight of smaller sectors for a long stretch. Tier 1 intentionally
-          routes early Round 2 inflows into the largest sectors where dollar shortfalls accumulate fastest.
+		<li>
+          <strong>Self-Correcting Weights:</strong> Whether you entered proportionally across 11 sectors (Track A),
+          sequentially (Track B), or across all 25 industry groups on Day 1 (Track C), smaller sectors already hold
+          their target weight from Round 1. Tier 1 intentionally routes Round 2 inflows into the largest sectors where
+          dollar shortfalls accumulate fastest.
         </li>
         <li>
           <strong>No Capital Wasted on Low-Weight Buckets:</strong> Skipping smaller sectors prevents over-allocating capital
