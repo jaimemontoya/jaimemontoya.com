@@ -119,7 +119,7 @@ Powered by <span class=\"cod\"><a href=\"/framework/\" style=\"color: #fff !impo
   {
     echo "\t\t<footer>\n";
     echo "\t\t\t<div>\n";
-    echo "\t\t\t\t<p><a href=\"/\">Home</a> · <a href=\"/about/\">About</a> · <a href=\"#\">Back to top</a></p>\n";
+    echo "\t\t\t\t<p><a href=\"/\">Home</a> · <a href=\"/framework/\">Framework</a>· <a href=\"/about/\">About</a> · <a href=\"#\">Back to top</a></p>\n";
     echo "\t\t\t\t<p><small>&copy; " . date("Y") . " Jaime Montoya</small></p>\n";
     echo "\t\t\t</div>\n";
     echo "\t\t</footer>\n";
