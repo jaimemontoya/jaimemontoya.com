@@ -46,7 +46,7 @@
 	  <h3 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Track C: Static Lump-Sum Entry (All 25 Industry Leaders)</h3>
       <p><em>Best for retirees or windfall recipients (e.g., home sale or inheritance) unlikely to add regular future cash.</em></p>
       <ol>
-        <li><strong>Deploy Across All 25 Leaders on Day 1:</strong> Multiply each sector's weight by each leader's intra-sector share (<code>Target_Sector_Weight * Industry_Group_Share</code>) to fund every group immediately.</li>
+        <li><strong>Deploy Across All 25 Leaders on Day 1:</strong> Multiply each sector's weight by each leader's intra-sector share (<pre><code>Target_Sector_Weight * Industry_Group_Share</code></pre>) to fund every group immediately.</li>
         <li><strong>Full-Roster Handoff:</strong> All 25 positions start active on Day 1; any occasional cash or dividends still flow through Round 2.</li>
       </ol>
 
