@@ -125,7 +125,7 @@ Industry_Group_Gap_($) = (New_Sector_Bucket * Industry_Group_Share) - Current_Va
           <strong>Column 1 Percentages:</strong> Reflect S&amp;P 500 GICS sector weights as of <strong>24 December 2026</strong> (summing to <strong>100.00%</strong>).
         </li>
         <li>
-          <strong>Column 3 Percentages:</strong> Reflect each leader's <code>Industry_Group_Share</code> inside its sector using the Tier 2 formula (<code>Market_Cap(Group_Leader) / Sum(Market_Caps of All Group Leaders in Sector)</code>), calculated from <strong>24 December 2026</strong> market caps. <em>(For dual-listed cells like Chubb/Progressive, LVMH/Nike, and Union Pacific/Uber, the larger market-cap leader&mdash;Chubb, LVMH, and Union Pacific&mdash;was used.)</em>
+          <strong>Column 3 Percentages:</strong> Reflect each leader's <pre><code>Industry_Group_Share</code></pre> inside its sector using the Tier 2 formula (<pre><code>Market_Cap(Group_Leader) / Sum(Market_Caps of All Group Leaders in Sector)</code></pre>), calculated from <strong>24 December 2026</strong> market caps. <em>(For dual-listed cells like Chubb/Progressive, LVMH/Nike, and Union Pacific/Uber, the larger market-cap leader&mdash;Chubb, LVMH, and Union Pacific&mdash;was used.)</em>
         </li>
       </ul>
 
