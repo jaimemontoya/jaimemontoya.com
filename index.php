@@ -39,12 +39,34 @@
     my decisions accountable to the numbers rather than emotion. You can learn
     more about my background on my <a href=\"/about/\">About page</a>.
   </p>
+</section>
+<section id=\"thesis\">
+  <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">The Thesis: Democratizing Institutional-Grade Direct Indexing</h2>
   <p>
-    <em
-      >Disclaimer: This website documents my personal portfolio tracking and
-      data experiments. Nothing here constitutes financial or investment
-      advice.</em
-    >
+    Like the value-investing school of Benjamin Graham and Warren Buffett at <a href=\"https://columbia.edu\" rel=\"noreferrer\">Columbia University</a>, this experiment rejects the idea that investors must settle for average market returns. Concentrating capital in businesses with durable economic moats can beat passive indexes—provided you avoid the traps documented by empirical finance research at the <a href=\"https://chicago.edu\" rel=\"noreferrer\">University of Chicago</a> and popularized through Jack Bogle's index-fund revolution out of <a href=\"https://princeton.edu\" rel=\"noreferrer\">Princeton University</a>, which showed that high fees, frequent trading, and emotional stock-picking doom most active managers to fail.
+  </p>
+  <p>
+    Historically, capturing that edge without a pooled fund required <strong>direct indexing</strong>—a wealth-management strategy reserved exclusively for ultra-high-net-worth clients. Modern market infrastructure and open-source deterministic software eliminate that barrier. <strong>The Two-Tier GICS Allocation Framework</strong> belongs to the school of <strong>systematic direct indexing</strong> and <strong>quality-moat investing</strong>, democratizing institutional-grade portfolio construction through transparent code. While Graham and Buffett relied on manual, discretionary judgment, this ETL pipeline automates Columbia's market-beating conviction while preserving Bogle's zero-cost discipline—deploying capital strictly into the #1 market-cap leaders across all 25 GICS Industry Groups with zero management fees and zero forced selling.
+  </p>
+  <p>
+    To prove whether this open-source architecture can outperform passive ETFs over multi-decade horizons, this experiment is governed by three non-negotiable standards:
+  </p>
+  <ol>
+    <li>
+      <strong>Uncompromising Empirical Honesty:</strong> Every month and year of live, real-money performance is published openly against <strong>SPY</strong>, <strong>QQQ</strong>, and <strong>DIA</strong>—through both bull markets and multi-year drawdowns—with zero retroactive edits or cherry-picked timeframes.
+    </li>
+    <li>
+      <strong>Reproducible Open-Source Tooling:</strong> The entire ETL pipeline, GICS sector-weight mapping, and tranche allocation logic are open-source and deterministic, enabling any developer, investor, or researcher to independently verify inputs and reproduce every allocation decision down to the penny.
+    </li>
+    <li>
+      <strong>Rigorous Academic Validation:</strong> Beyond live tracking, the framework's mathematical equations are formalized for point-in-time historical backtesting and empirical peer review—subjecting the methodology to institutional-grade statistical scrutiny rather than anecdotal claims.
+    </li>
+  </ol>
+  <p>
+    <a href=\"/framework/\">Explore The Two-Tier GICS Allocation Framework &rarr;</a>
+  </p>
+  <p>
+    <small><em>Disclaimer: This website documents my personal portfolio tracking and data experiments. Nothing here constitutes financial or investment advice.</em></small>
   </p>
 </section>
 <h2 style=\"cursor: default; user-select: none; -webkit-font-smoothing: antialiased; font-family: Arial; font-size: 16px; font-weight: bold;\">Jaime Montoya's Stock Investments from 12 November 2024 to 26 December 2026 versus hypothetical investments of the same amounts on NASDAQ-100 (QQQ), S&P 500 (SPY), and Dow Jones (DIA).</h2>
