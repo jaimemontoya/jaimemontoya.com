@@ -1,11 +1,5 @@
 From Friday, 16 July 2026.
 
-Saturday, 18 July 2026:
-Running 							PASSED
-Studying 						FAILED
-The Expanded Bible devotional!		PASSED
-The Wall Street Journal				PASSED
-
 Saturday, 19 July 2026:
 Running 							PASSED
 Studying 						FAILED
@@ -163,7 +157,7 @@ The Expanded Bible devotional!	FAILED
 The Wall Street Journal				PASSED
 
 Saturday, 14 August 2026:
-Running 						FAILED
+Running 							PASSED
 Studying 						FAILED
 The Expanded Bible devotional!	FAILED
 The Wall Street Journal				PASSED
@@ -603,10 +597,10 @@ The Wall Street Journal				PASSED
 
 33. items
 
-1st.      -- 14. From December 12, 2024 to ?: UCSS Board: 1816h. 24m. 29s.																	MODIFIED!
-2nd.      -- 1. From July 16, 2024 to ?: Team International: 1593h. 37m. 53s.																MODIFIED!
-3th.      -- 30. From 11 May 2026 to ?: Reading business/economics subscriptions: 481h. 46m. 38s.											MODIFIED!
-4rd.      -- 2. From July 16, 2024 to ?: jaimemontoya.com: 459h. 25m. 23s.																	MODIFIED!
+1st.      -- 14. From December 12, 2024 to ?: UCSS Board: 1817h. 29m. 29s.																	MODIFIED!
+2nd.      -- 1. From July 16, 2024 to ?: Team International: 1593h. 47m. 53s.																MODIFIED!
+3th.      -- 30. From 11 May 2026 to ?: Reading business/economics subscriptions: 484h. 08m. 38s.											MODIFIED!
+4rd.      -- 2. From July 16, 2024 to ?: jaimemontoya.com: 460h. 01m. 21s.																	MODIFIED!
 5th.      -- 18. From 4 Feb 2025 to ?: Personal finance software: 250h. 08m. 14s.															MODIFIED!
 6th.      -- 3. From July 16, 2024 to ?: unionchurchss.org & UCSS Board Total: 223h. 42m.
 7th.      -- 7. From September 4, 2024 to ?: Cupon Club: 196h. 59m. 51s.
