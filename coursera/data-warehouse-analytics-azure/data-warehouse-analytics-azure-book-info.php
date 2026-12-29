@@ -2,7 +2,7 @@
   $index->content .= 
            "\t\t\t<a href=\"/coursera/data-warehouse-analytics-azure/\"><div class=\"book\">
 				<div class=\"book-thumbnail\">
-					<div class=\"book-cover\" id=\"data-warehouse-analytics-azure-img\"></div>
+					<div class=\"book-cover\" id=\"coursera-data-warehouse-analytics-azure-img\"></div>
 				</div>
                 <div class=\"book-title-authors-read-by\">
 		            <span>Modern Data Warehouse Analytics in Microsoft Azure</span>
