@@ -62,7 +62,7 @@ class WeightPage extends Page
 	echo "\t\t\t\t\t['2023',57.43],\n";
 	echo "\t\t\t\t\t['2024',57.43],\n";
 	echo "\t\t\t\t\t['2025',57.21],\n";
-	echo "\t\t\t\t\t['2026',58.32]\n";
+	echo "\t\t\t\t\t['2026',58.63]\n";
 	echo "\t\t\t\t]);\n";
 	echo "\t\t\t\t// Set chart options\n";
 	echo "\t\t\t\tvar options = {'title':'Jaime Montoya\'s weight history by year'};\n";
@@ -81,7 +81,15 @@ class WeightPage extends Page
 	echo "\t\t\t\t\t['Jan',57.25],\n";
 	echo "\t\t\t\t\t['Feb',58.28],\n";
 	echo "\t\t\t\t\t['Mar',57.87],\n";
-	echo "\t\t\t\t\t['Apr',59.04]\n";
+	echo "\t\t\t\t\t['Apr',59.04],\n";
+	echo "\t\t\t\t\t['May',58.84],\n";
+	echo "\t\t\t\t\t['Jun',57.58],\n";
+	echo "\t\t\t\t\t['Jul',59.31],\n";
+	echo "\t\t\t\t\t['Aug',59.51],\n";
+	echo "\t\t\t\t\t['Sep',58.5],\n";
+	echo "\t\t\t\t\t['Oct',59.32],\n";
+	echo "\t\t\t\t\t['Nov',59.32],\n";
+	echo "\t\t\t\t\t['Dec',60.38],\n";
 	echo "\t\t\t\t]);\n";
 	echo "\t\t\t\t// Set chart options\n";
 	echo "\t\t\t\tvar options = {'title':'Jaime Montoya\'s 2026 weight history by month'};\n";
